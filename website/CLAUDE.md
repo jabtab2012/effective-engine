@@ -14,7 +14,7 @@ Anything marked `TODO` is unknown. Never fill it with a guess — ask, or pull i
 | Item | Status |
 |---|---|
 | Hosting | **Undecided** — WordPress.com Business+, or self-hosted (SiteGround / WP Engine / GoDaddy Managed WP). Build so either works; start with a local WordPress copy. |
-| Site inventory (crawl) | **Not started.** The cloud session's network policy blocks `jtcollectivetinyhomes.com`; add it under Allowed domains, or run the crawl locally. |
+| Site inventory (crawl) | **Done 2026-11-30** via Composio/Firecrawl (the session's network blocks the domain directly). 34 URLs → `inventory/urls.csv`. Full page text + image list (510 images, 284 unique) are in the Composio bundle, not yet in this repo. |
 | Photo originals | Not downloaded |
 | Brief details from the claude.ai planning chat | Partially captured; see section 8 for what's missing |
 
@@ -26,40 +26,62 @@ Anything marked `TODO` is unknown. Never fill it with a guess — ask, or pull i
 - **Domain:** jtcollectivetinyhomes.com · **Email domain:** jtcollective.net
 - **Phone:** (408) 825-3707 — keep this as the main number in the footer and Google Business Profile (local SEO).
 - **Hours:** Mon–Fri 8am–4pm
-- **Address:** `TODO`
+- **Address:** 1433 Menlo Avenue Ste 102, Clovis, CA 93611
+- **Contact on site:** Jacob Brown, (408) 825-3707
 - **CSLB license:** #1164730 (must stay in the footer)
-- **DMV license numbers:** `TODO` (must stay in the footer)
-- **Certifications:** `TODO`
-- **Press / "As Seen In":** New Atlas, Yanko Design (article URLs `TODO`) — others `TODO`
-- **Review quotes:** `TODO` (Google reviews live on Google; they're unaffected by the move)
+- **CA DMV Dealer #49299 · Manufacturer #47278** (must stay in the footer, exactly: `CSLB #1164730 · CA DMV Dealer #49299 · Manufacturer #47278`)
+- **Certifications:** ANSI A119.5 (tiny homes on wheels / park model RV); CA Title 24 (modular)
+- **Financing partner:** 21st Mortgage
+- **Build time:** 3–6 months, then delivery and setup
+- **Google rating:** 4.9 stars (Google Business Profile cid=14520676458067943764)
+- **Social:** Facebook, Instagram @jt_collective, Yelp, YouTube @JTCollective
+- **Press / "As Seen In":**
+  - Built America Magazine: The Modular Movement (**live link is broken — points to `/#`**; link to the blog post or the magazine)
+  - New Atlas: The Summit — https://newatlas.com/tiny-houses/summit-tiny-house-jt-collective/
+  - Yanko Design: The Magnolia — https://www.yankodesign.com/2026/09/23/the-tiny-home-design-that-has-americans-rethinking-where-the-bedroom-should-go/
+  - Tiny Living: Best Builders in California — https://tinyliving.com/tiny-house-builders-california/
+- **Review quotes:** on the home page (e.g. Simon Parish). Pull the full text from the page export. Google reviews live on Google, so they're unaffected by the move.
 
-### Models
-| Model | Type | Sizes | Price | Current URL |
+### Models (from live page titles/descriptions)
+| Model | Type | Key specs | Price | URL |
 |---|---|---|---|---|
-| The Magnolia | `TODO` | `TODO` | `TODO` | /the-magnolia |
-| Cedar Ridge | `TODO` | `TODO` | `TODO` | /cedar-ridge-model |
-| Cedar Ridge XL | `TODO` | `TODO` | `TODO` | `TODO` |
-| Summit | **Both on wheels AND modular** | `TODO` | `TODO` | `TODO` |
-| Pods | `TODO` | `TODO` | `TODO` | `TODO` |
+| The Magnolia | On wheels | 26 ft, single loft, full kitchen, 36" shower | From $105,000 | /the-magnolia |
+| Cedar Ridge | On wheels | Two lofts, wood-look exterior, farmhouse kitchen | From $129,000 | /cedar-ridge-model |
+| Cedar Ridge XL | On wheels | Two lofts, bay window seating, full kitchen | From $159,000 | /cedar-ridge-xl |
+| Summit | **On wheels AND CA Title 24 modular** | 399 sq ft single level, ground-floor bedroom, trifold glass doors, 6' French door | $179k on wheels / $185k modular | /the-summit |
+| The Duo | On wheels | `TODO` (no page of its own; only in the /tiny-homes-on-wheels description) | $185k | — |
+| The Madera | `TODO` | "Our biggest build yet" | `TODO` | /the-madera |
+| Grill & Chill Pods | Outdoor kitchen pod | Delivered fully assembled | `TODO` | /pods |
+
+All on-wheels models: ANSI A119.5 certified.
 
 ---
 
-## 3. Site map (to verify against the crawl)
+## 3. Site map — 34 live URLs (see `inventory/urls.csv`)
 
-Every URL must stay exactly the same, or get a 301 redirect. Record the title, meta description and
-image alt text for every page in `inventory/urls.csv` (create it during the crawl).
+Every URL must stay exactly the same, or get a 301 redirect. `inventory/urls.csv` has each page's
+title, meta description, H1 and image counts. Reproduce titles and descriptions exactly.
 
-- Home
-- Tiny Homes on Wheels
-- Modular
-- Model pages: Magnolia (/the-magnolia), Cedar Ridge (/cedar-ridge-model), Cedar Ridge XL, Summit
-- Gallery · Pods · Our Story · Build With Us · Financing · FAQs · Contact
-- Fresno city page (/tiny-homes-fresno)
-- 6 customer-build pages (URLs `TODO`)
-- All blog posts (URLs `TODO`)
-- Footer: CSLB + DMV numbers, hours, phone
+- **Main (12):** / · /tiny-homes-on-wheels · /modular-homes · /gallery · /pods · /our-story · /build-with-us · /financing · /faqs · /contact-us · /vacation-rentals · /blog
+- **Models (5):** /the-magnolia · /cedar-ridge-model · /cedar-ridge-xl · /the-summit · /the-madera
+- **City (1):** /tiny-homes-fresno
+- **Customer builds (5):** /jareds-cedar-ridge-xl · /kyles-cedar-ridge · /drews-man-cave · /chris-custom-studio · /mikes-dual-loft-1 (the gallery also links these)
+- **Blog posts (11):** all under `/blog/f/<slug>`. GoDaddy's `/blog/f/` prefix isn't WordPress's default. Either set the post permalink structure to `/blog/f/%postname%/`, or keep the old URLs with 301s. One slug contains an em dash and a curly apostrophe (`tiny-fest-costa-mesa—here’s-what-happened`), so test that redirect explicitly.
+- **Not in the sitemap but must still work:** `/sitemap.xml` (index) → `/sitemap.website.xml`, `/sitemap.blog.xml`. Once Rank Math/Yoast is on, 301 the old child sitemaps to the new sitemap index.
+- **Trailing slashes:** GoDaddy URLs have none; WordPress adds them. WordPress's automatic 301 covers this, but make sure canonical tags match.
 
-Professional photo shoots to download as originals: Summit, Voelz, Madera, Nelson.
+Professional photo shoots to download as originals: Summit, Voelz, Madera, Nelson. All current images are on `img1.wsimg.com` (GoDaddy's CDN), which **goes away when GoDaddy is cancelled**: download every one before cancelling.
+
+### Problems found on the live site (fix them in the rebuild)
+- **No schema markup** on any page: add LocalBusiness, Product and FAQPage.
+- **Open Graph:** `og:title` is "JT Collective" and `og:image` is the same Nelson photo on every page. Set a per-page OG title and image.
+- **Broken widgets:** "An error occurred." shows as an H1 on /cedar-ridge-model, /gallery (×2) and /mikes-dual-loft-1.
+- **Several H1s per page:** the blog template wraps every post in an H1 "Blogs", and some posts use H1s for section headings. Use one H1 per page.
+- **Missing image alt text:** 74 of the images on /tiny-homes-fresno have none; the home page is missing 4, /tiny-homes-on-wheels 6, /cedar-ridge-xl 5, and /blog/f/the-cedar-ridge 5.
+- **Weak titles/descriptions:** /the-madera, /vacation-rentals, the 5 customer-build pages (their descriptions are generic or wrong; Mike's reads "Explore our collection…"), and /blog/f/the-cedar-ridge (its description is just "Exterior").
+- **The Duo** is priced in the /tiny-homes-on-wheels description but has no page.
+- **Contact form:** GoDaddy's form collects only name, email and phone. Replace it with the HubSpot form (section 6).
+- The **cookie banner** says the site uses analytics cookies; keep a compliant one.
 
 ---
 
@@ -103,7 +125,7 @@ Professional photo shoots to download as originals: Summit, Voelz, Madera, Nelso
 ## 7. Build order
 
 1. Pick hosting.
-2. Crawl and inventory the current site → `inventory/`.
+2. ~~Crawl and inventory the current site~~ → done, see `inventory/`.
 3. Build on a temporary address (local first).
 4. Forms → HubSpot, GA4/GTM, Search Console, pixels, redirects.
 5. Testing checklist (every URL, every form, every tracking event, mobile, speed).
@@ -115,8 +137,10 @@ Professional photo shoots to download as originals: Summit, Voelz, Madera, Nelso
 ## 8. Open items
 
 - [ ] Choose hosting
-- [ ] Allow `jtcollectivetinyhomes.com` in the cloud network settings (or crawl locally) and run the inventory
-- [ ] Fill every `TODO` above from the planning chat or the crawl
+- [x] Crawl and inventory the live site (34 URLs)
+- [ ] Bring the full page text and image list into `inventory/` (see the note in section 1)
+- [ ] Download all original photos before GoDaddy is cancelled
+- [ ] Fill the remaining `TODO`s from the planning chat
 - [ ] Edits to the cost blog post
 - [ ] Isaac follow-up (details `TODO`)
 - [ ] Wording for step 3 (wheel removal) — `TODO`
