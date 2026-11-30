@@ -143,7 +143,7 @@ WordPress 6.5.5 + SQLite from the npm package `@wp-playground/wordpress-builds` 
 stripped, so wp-admin is mostly unstyled; the front end uses only the theme's own CSS).
 
 ```bash
-cd /home/user/wp-local/site && php -S 127.0.0.1:8080 ../router.php   # site at http://localhost:8080
+cd /home/user/wp-local/site && php -S 127.0.0.1:8080 ../router.php   # site at http://localhost:8080 (router.php + wpcli.php are kept in website/tools/local/)
 python3 website/tools/build_import.py                                  # rebuild import/content.json
 php /home/user/wp-local/wpcli.php <script.php>                          # run PHP inside WordPress (no WP-CLI here)
 ```
