@@ -39,20 +39,23 @@ h4, h5, h6 { font-size: 1.2rem; }
 .skip-link:focus { left: 8px; top: 8px; background: #fff; padding: 8px 12px; z-index: 1000; }
 
 /* Header */
-.site-header { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 50; }
+.site-header { background: var(--bg-dark); position: sticky; top: 0; z-index: 50; }
+.site-header a { color: var(--on-dark); }
+.site-header a:hover { color: #fff; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 80px; }
-.site-logo img { max-height: 64px; width: auto; }
+.custom-logo-link { display: block; }
+.custom-logo-link img, .site-logo img { max-height: 64px; width: auto; }
 .site-logo { font-family: var(--head); font-size: 1.6rem; text-decoration: none; text-transform: uppercase; }
-.nav-toggle { display: none; background: none; border: 1px solid var(--line); padding: 8px 12px; font: inherit; cursor: pointer; }
+.nav-toggle { display: none; background: none; color: var(--on-dark); border: 1px solid #555; padding: 8px 12px; font: inherit; cursor: pointer; }
 .primary-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; flex-wrap: wrap; }
 .primary-nav li { position: relative; }
 .primary-nav a { display: block; padding: 8px 10px; text-decoration: none; font-size: 15px; text-transform: uppercase; letter-spacing: .06em; }
-.primary-nav .sub-menu { display: none; position: absolute; top: 100%; left: 0; min-width: 220px; background: #fff; border: 1px solid var(--line); flex-direction: column; }
+.primary-nav .sub-menu { display: none; position: absolute; top: 100%; left: 0; min-width: 220px; background: var(--bg-dark); border: 1px solid #3a3a3a; flex-direction: column; }
 .primary-nav li:hover > .sub-menu, .primary-nav li:focus-within > .sub-menu { display: flex; }
 
 @media (max-width: 900px) {
 	.nav-toggle { display: block; }
-	.primary-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--line); }
+	.primary-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg-dark); border-bottom: 1px solid #3a3a3a; }
 	.primary-nav.open { display: block; }
 	.primary-nav ul { flex-direction: column; padding: 8px 16px; }
 	.primary-nav .sub-menu { display: flex; position: static; border: 0; padding-left: 16px; }

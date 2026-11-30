@@ -1,0 +1,133 @@
+<?php
+/**
+ * Move every GoDaddy-hosted image (img1.wsimg.com) into the WordPress Media Library and
+ * point all pages/posts at the local copies. Safe to re-run.
+ *
+ * Usage (inside WordPress, e.g. `wp eval-file tools/localize_images.php`):
+ *   JTC_PHOTO_DIR=/path/to/originals  — folder of original files, named as on GoDaddy
+ *                                       (URL-decoded basename). Missing files are downloaded.
+ *
+ * Alt text: the first non-empty alt used for that photo on the live site is stored on the attachment.
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit( "Run inside WordPress.\n" );
+}
+require_once ABSPATH . 'wp-admin/includes/image.php';
+require_once ABSPATH . 'wp-admin/includes/file.php';
+require_once ABSPATH . 'wp-admin/includes/media.php';
+
+$dir = getenv( 'JTC_PHOTO_DIR' ) ?: sys_get_temp_dir() . '/jtc-photos';
+wp_mkdir_p( $dir );
+
+// Alt text per photo from the crawl.
+$alts = array();
+$fh   = fopen( dirname( __DIR__ ) . '/inventory/images.csv', 'r' );
+fgetcsv( $fh );
+while ( ( $row = fgetcsv( $fh ) ) !== false ) {
+	list( , $src, $alt ) = $row;
+	$base = explode( '/:/', $src )[0];
+	if ( '' !== $alt && ! str_starts_with( $alt, '//img1.wsimg.com' ) && ! preg_match( '/^image\d+$/', $alt ) && empty( $alts[ $base ] ) ) {
+		$alts[ $base ] = $alt;
+	}
+}
+fclose( $fh );
+
+/** Get (or create) the attachment for a GoDaddy base URL. */
+function jtc_attachment_for( $base, $dir, $alts ) {
+	$found = get_posts(
+		array(
+			'post_type'      => 'attachment',
+			'post_status'    => 'inherit',
+			'meta_key'       => '_jtc_source_url',
+			'meta_value'     => $base,
+			'posts_per_page' => 1,
+			'fields'         => 'ids',
+		)
+	);
+	if ( $found ) {
+		return $found[0];
+	}
+	$name = rawurldecode( basename( $base ) );
+	$path = $dir . '/' . $name;
+	if ( ! file_exists( $path ) ) {
+		$tmp = download_url( $base, 120 );
+		if ( is_wp_error( $tmp ) ) {
+			echo "  download failed: $name\n";
+			return 0;
+		}
+		rename( $tmp, $path );
+	}
+	// Clean, SEO-friendly filename (spaces etc. -> dashes); copy so the original stays untouched.
+	$tmp = wp_tempnam( $name );
+	copy( $path, $tmp );
+	$file = array(
+		'name'     => sanitize_file_name( $name ),
+		'tmp_name' => $tmp,
+	);
+	$id = media_handle_sideload( $file, 0, null, array( 'post_title' => pathinfo( $name, PATHINFO_FILENAME ) ) );
+	if ( is_wp_error( $id ) ) {
+		echo "  import failed: $name — " . $id->get_error_message() . "\n";
+		return 0;
+	}
+	update_post_meta( $id, '_jtc_source_url', $base );
+	if ( ! empty( $alts[ $base ] ) ) {
+		update_post_meta( $id, '_wp_attachment_image_alt', $alts[ $base ] );
+	}
+	return $id;
+}
+
+$posts = get_posts(
+	array(
+		'post_type'      => array( 'page', 'post' ),
+		'post_status'    => 'publish',
+		'posts_per_page' => -1,
+	)
+);
+$done  = array();
+foreach ( $posts as $p ) {
+	$html = $p->post_content;
+	if ( false === strpos( $html, 'img1.wsimg.com' ) ) {
+		continue;
+	}
+	$first = 0;
+	$html  = preg_replace_callback(
+		'#<img([^>]*?)src="(https://img1\.wsimg\.com/[^"]+)"([^>]*)>#',
+		function ( $m ) use ( $dir, $alts, &$done, &$first ) {
+			$base = explode( '/:/', $m[2] )[0];
+			if ( ! isset( $done[ $base ] ) ) {
+				$done[ $base ] = jtc_attachment_for( $base, $dir, $alts );
+			}
+			$id = $done[ $base ];
+			if ( ! $id ) {
+				return $m[0];
+			}
+			$first = $first ?: $id;
+			$url   = wp_get_attachment_image_url( $id, 'large' );
+			$attrs = $m[1] . $m[3];
+			$attrs = preg_replace( '/\sclass="[^"]*"/', '', $attrs );
+			// wp-image-ID lets WordPress add srcset/sizes and width/height automatically.
+			return '<img' . $attrs . ' src="' . esc_url( $url ) . '" class="wp-image-' . $id . '">';
+		},
+		$html
+	);
+	kses_remove_filters();
+	wp_update_post( wp_slash( array( 'ID' => $p->ID, 'post_content' => $html ) ) );
+	if ( $first && ! has_post_thumbnail( $p->ID ) ) {
+		set_post_thumbnail( $p->ID, $first );
+	}
+	$og = get_post_meta( $p->ID, '_jtc_og_image', true );
+	if ( $og && str_contains( $og, 'img1.wsimg.com' ) && $first ) {
+		update_post_meta( $p->ID, '_jtc_og_image', wp_get_attachment_image_url( $first, 'large' ) );
+	}
+	echo "localized /{$p->post_name}\n";
+}
+
+// Site logo (GoDaddy header logo).
+$logo_base = 'https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20Logo%20FNL_JT%20White-c81478b.png';
+$logo_id   = jtc_attachment_for( $logo_base, $dir, array( $logo_base => 'JT Collective' ) );
+if ( $logo_id ) {
+	set_theme_mod( 'custom_logo', $logo_id );
+}
+
+echo count( array_filter( $done ) ) . " images in the Media Library.\n";

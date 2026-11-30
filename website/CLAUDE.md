@@ -17,7 +17,7 @@ Anything marked `TODO` is unknown. Never fill it with a guess — ask, or pull i
 | Site inventory (crawl) | **Done 2026-11-30** via Composio/Firecrawl (the session's network blocks the domain directly). 34 URLs → `inventory/urls.csv`. |
 | Page text + images.csv | **Copied** into `inventory/pages/` (34 files) and `inventory/images.csv`, byte-identical to the crawl |
 | WordPress build | **v0.1 running locally**: all 34 URLs, titles and descriptions match the live site (verified). Custom theme `wp-content/themes/jtcollective`; content from `tools/build_import.py` → `import/content.json` → `tools/import.php`. |
-| Photo originals | Not downloaded. Pages still hotlink `img1.wsimg.com` (GoDaddy CDN), which dies when GoDaddy is cancelled. |
+| Photo originals | **Downloaded** (257 files, 139 MB, full resolution) to `/home/user/wp-local/photos` (container only, not in git). The 134 used on pages are in the local Media Library with alt text; no page links to `img1.wsimg.com` any more (verified). Not yet backed up off this container. |
 | Brief details from the claude.ai planning chat | Partially captured; see section 8 for what's missing |
 
 ---
@@ -149,7 +149,9 @@ php /home/user/wp-local/wpcli.php <script.php>                          # run PH
 ```
 
 On a real host: install WordPress, upload `wp-content/themes/jtcollective`, set permalinks to
-`/blog/f/%postname%` (no trailing slash, matching GoDaddy), then `wp eval-file tools/import.php`.
+`/blog/f/%postname%` (no trailing slash, matching GoDaddy), then `wp eval-file tools/import.php`
+followed by `JTC_PHOTO_DIR=<photos folder> wp eval-file tools/localize_images.php` (downloads any missing photos itself).
+Local dev: `DISABLE_WP_CRON` and `WP_HTTP_BLOCK_EXTERNAL` are on, and the server runs with `PHP_CLI_SERVER_WORKERS=4` (otherwise loopback requests hang the single-threaded server).
 
 ### Rebuild v0.1: what's carried over as-is, and what isn't yet
 - Same: every URL, `<title>`, meta description, page text, headings, image alt text, menu structure, footer licenses.
@@ -162,7 +164,10 @@ On a real host: install WordPress, upload `wp-content/themes/jtcollective`, set 
 - [x] Crawl and inventory the live site (34 URLs)
 - [x] Bring the full page text and image list into `inventory/`
 - [x] Import all pages/posts into WordPress with identical URLs, titles and descriptions
-- [ ] Allow `img1.wsimg.com` (and `wordpress.org`) in the environment's network settings so photos can be downloaded into the Media Library
+- [x] Network now allows `img1.wsimg.com`, `wordpress.org`, `jtcollectivetinyhomes.com`
+- [x] Photos downloaded and moved into the Media Library (`tools/localize_images.php`)
+- [ ] Back up the original photos somewhere permanent (Google Drive / Dropbox) before cancelling GoDaddy
+- [ ] Upgrade the local copy to current WordPress from wordpress.org
 - [ ] Match GoDaddy section layouts (hero, image/text rows, review carousel)
 - [ ] Download all original photos before GoDaddy is cancelled
 - [ ] Fill the remaining `TODO`s from the planning chat

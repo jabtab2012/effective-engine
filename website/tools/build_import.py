@@ -103,6 +103,7 @@ def to_html(md: str) -> str:
         lambda m: '<div class="gallery-grid">' + re.sub(r"</?li>", "", m.group(1)) + "</div>",
         html,
     )
+    html = re.sub(r'<img[^>]*src="data:image/svg\+xml[^"]*"[^>]*/?>', "", html)  # GoDaddy widget arrow icons
     html = html.replace("<img ", '<img loading="lazy" ')
     # Internal links: absolute live URLs -> root-relative so they work on any host.
     html = html.replace(f'href="{SITE}/', 'href="/').replace(f'href="{SITE}"', 'href="/"')
