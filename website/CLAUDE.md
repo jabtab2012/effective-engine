@@ -13,7 +13,7 @@ Anything marked `TODO` is unknown. Never fill it with a guess — ask, or pull i
 
 | Item | Status |
 |---|---|
-| Hosting | **SiteGround** (account created 2026-11-30; site on a temporary domain first) — was: Undecided — WordPress.com Business+, or self-hosted (SiteGround / WP Engine / GoDaddy Managed WP). Build so either works; start with a local WordPress copy. |
+| Hosting | **SiteGround** — temporary site https://jacobb295.sg-host.com (admin: /wp-admin). Created 2026-11-30; real domain still on GoDaddy — was: Undecided — WordPress.com Business+, or self-hosted (SiteGround / WP Engine / GoDaddy Managed WP). Build so either works; start with a local WordPress copy. |
 | Site inventory (crawl) | **Done 2026-11-30** via Composio/Firecrawl (the session's network blocks the domain directly). 34 URLs → `inventory/urls.csv`. |
 | Page text + images.csv | **Copied** into `inventory/pages/` (34 files) and `inventory/images.csv`, byte-identical to the crawl |
 | WordPress build | **v0.1 running locally**: all 34 URLs, titles and descriptions match the live site (verified). Custom theme `wp-content/themes/jtcollective`; content from `tools/build_import.py` → `import/content.json` → `tools/import.php`. |
