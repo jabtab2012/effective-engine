@@ -99,19 +99,7 @@ add_action(
 	1
 );
 
-/**
- * [jtc_contact_form] marks where the GoDaddy contact form was.
- * Replace the output with the HubSpot form embed once the form is built (see CLAUDE.md §6).
- */
-add_shortcode(
-	'jtc_contact_form',
-	function () {
-		$b = jtc_business();
-		return '<div class="jtc-contact-form" data-todo="hubspot-form"><p><strong>Contact Us</strong></p>'
-			. '<p>Call <a href="tel:' . esc_attr( $b['phone_raw'] ) . '">' . esc_html( $b['phone'] ) . '</a> or email '
-			. '<a href="mailto:' . esc_attr( $b['email'] ) . '">' . esc_html( $b['email'] ) . '</a>.</p></div>';
-	}
-);
+require_once __DIR__ . '/inc/lead-form.php';
 
 /**
  * Structured data: LocalBusiness on the home page, FAQPage wherever the content has FAQ accordions.

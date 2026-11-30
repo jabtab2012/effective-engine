@@ -174,9 +174,25 @@ inner-page headers); dead "Built America" button now links to its blog post; con
 ### Rebuild v0.1: what's carried over as-is, and what isn't yet
 - Same: every URL, `<title>`, meta description, page text, headings, image alt text, menu structure, footer licenses.
 - Done in v0.2: GoDaddy's visual layouts (see above).
-- Not yet: the HubSpot form (`[jtc_contact_form]` placeholder), GA4/GTM, SEO plugin.
+- Not yet: HubSpot token on the host (form is built, see §9), GA4/GTM, SEO plugin.
 
-## 9. Open items
+## 9. HubSpot lead capture (built)
+
+- Portal: hub **248112820** (jacob@jtcollective.net). Custom Contact properties created 2026-11-30
+  (group "Custom information"): `jtc_model_interest` (multi-checkbox), `jtc_intended_use`,
+  `jtc_placement_location`, `jtc_timeline`, `jtc_budget`, `jtc_financing_interest`. Option values are
+  hard-coded in `inc/lead-form.php` → `jtc_lead_options()`; keep them in sync if edited in HubSpot.
+- Form: `[jtc_contact_form]` (theme `inc/lead-form.php`) on Home, Contact, Modular Homes, Fresno.
+  Server-side upsert by email → `/crm/v3/objects/contacts/batch/upsert` (sets lifecycle stage Lead when
+  allowed), then a Note on the contact with the message, source page and UTM/gclid/fbclid/referrer.
+  Every lead is also emailed to jacob@jtcollective.net; subject starts `[ACTION NEEDED]` if HubSpot failed.
+  Spam: honeypot + 3-second minimum. Fires `dataLayer` event `generate_lead` for GA4/GTM.
+- **Needs before launch:** a HubSpot private app token with scopes `crm.objects.contacts.read` +
+  `crm.objects.contacts.write`, set on the host in wp-config.php as `JTC_HUBSPOT_TOKEN` (never commit it).
+  Also configure SMTP (e.g. WP Mail SMTP) so the backup emails actually deliver.
+- Tested locally against a mock HubSpot API (payloads verified) and the no-HubSpot fallback.
+
+## 10. Open items
 
 - [ ] Choose hosting
 - [x] Crawl and inventory the live site (34 URLs)

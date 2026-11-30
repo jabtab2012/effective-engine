@@ -166,7 +166,11 @@ def sections_html(path: str) -> str | None:
             # The serializer wraps the whole banner in a tile; unwrap it.
             sec["html"] = re.sub(r'^<div class="tile"><img class="tile-bg"[^>]*><div class="tile-body">(.*)</div></div>$', r"\1", sec["html"], flags=re.S)
         style = f' style="background-color:{sec["bg"]}"' if sec["dark"] and sec.get("bg") and not sec.get("bgImg") else ""
-        out.append(f'<section class="{" ".join(cls)}"{style}>{bg}<div class="sec-inner">{polish(sec["html"])}</div></section>')
+        inner = polish(sec["html"])
+        # GoDaddy's "Contact us" button opened a pop-up form; put the HubSpot-connected form inline.
+        if path in ("/", "/contact-us") and re.search(r"<h[12]>Contact Us</h[12]>", inner) and "jtc_contact_form" not in inner:
+            inner += '<div class="jtc-form">[jtc_contact_form]</div>'
+        out.append(f'<section class="{" ".join(cls)}"{style}>{bg}<div class="sec-inner">{inner}</div></section>')
     return "\n".join(out)
 
 

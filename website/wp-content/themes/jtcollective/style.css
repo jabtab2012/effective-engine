@@ -181,3 +181,26 @@ h4, h5, h6 { font-size: 1.2rem; }
 .row.split > .col:first-child { padding: 56px clamp(16px, 9vw, 120px); align-self: center; }
 .row.split > .col:last-child img { width: 100%; height: 100%; object-fit: cover; }
 .lead { font-size: 1.25rem; color: var(--muted); }
+
+/* Inquiry form */
+.jtc-form { margin-top: 32px; }
+.jtc-lead { max-width: 760px; margin: 0 auto; text-align: left; }
+.jtc-lead-form label { display: block; font-size: 15px; font-weight: 600; margin-bottom: 14px; }
+.jtc-lead-form :is(input[type=text], input[type=email], input[type=tel], select, textarea) {
+	display: block; width: 100%; margin-top: 4px; padding: 12px; font: 16px var(--body);
+	border: 1px solid #bbb; border-radius: 4px; background: #fff; color: var(--ink);
+}
+.jtc-lead-form fieldset { border: 0; padding: 0; margin: 0 0 14px; }
+.jtc-lead-form legend { font-size: 15px; font-weight: 600; margin-bottom: 6px; padding: 0; }
+.jtc-lead-form .checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px 16px; }
+.jtc-lead-form label.check { font-weight: 400; margin: 0; display: flex; gap: 8px; align-items: center; }
+.jtc-lead-form .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.jtc-lead-form .f3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 16px; }
+@media (max-width: 640px) { .jtc-lead-form :is(.f2, .f3) { grid-template-columns: 1fr; } }
+.jtc-lead-form .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.jtc-lead-form button.btn { border: 0; cursor: pointer; font: 700 14px var(--body); letter-spacing: .08em; }
+.jtc-lead-msg { padding: 14px 16px; margin-bottom: 18px; border-radius: 4px; }
+.jtc-lead-msg.ok { background: #e7f5ea; color: #1d5b2a; }
+.jtc-lead-msg.err { background: #fbeaea; color: #8a1c1c; }
+.jtc-sec.is-dark .jtc-lead-form label, .jtc-sec.is-dark .jtc-lead-form legend { color: var(--on-dark); }
+.jtc-sec.is-dark .jtc-lead-form .btn { background: #fff; color: #111; }
