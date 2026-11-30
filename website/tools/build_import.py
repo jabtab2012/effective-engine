@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""Turn the scraped GoDaddy page exports (inventory/pages/*.md + inventory/urls.csv)
+into website/import/content.json, which tools/import.php loads into WordPress.
+
+Content is carried over as-is: same text, same headings, same images and alt text.
+Only GoDaddy chrome is removed (menu, footer, cookie banner, carousel duplicates,
+70px thumbnails, "An error occurred." widget errors, the dead GoDaddy form).
+"""
+import csv
+import json
+import re
+import sys
+from pathlib import Path
+
+import markdown
+
+ROOT = Path(__file__).resolve().parent.parent
+INV = ROOT / "inventory"
+OUT = ROOT / "import" / "content.json"
+SITE = "https://jtcollectivetinyhomes.com"
+
+IMG_MD = re.compile(r"!\[([^\]]*)\]\((https://img1\.wsimg\.com/[^)\s]+)\)")
+
+
+def clean_img_url(url: str) -> str:
+    """Drop GoDaddy crop/resize params and request a 1600px-wide rendition."""
+    base = url.split("/:/")[0]
+    return base + "/:/rs=w:1600,m"
+
+
+def slug_to_file(url: str) -> str:
+    path = url.replace(SITE, "")
+    return (re.sub(r"[^a-z0-9]+", "_", path.lower()).strip("_") or "home") + ".md"
+
+
+def extract_body(md: str, is_post: bool) -> tuple[str, str | None]:
+    lines = md.split("\n")
+    # Start: first H1 after the navigation block.
+    start = next(i for i, l in enumerate(lines) if l.startswith("# "))
+    date = None
+    if is_post:
+        # Blog template: "# Blogs" then the post. Skip to the post title (the line after "# Blogs"
+        # that is either an H1/H2 heading or the post title text).
+        rest = lines[start + 1 :]
+        for j, l in enumerate(rest):
+            m = re.match(r"^(?:#+\s*)?(.+)$", l.strip())
+            if l.strip() and not l.startswith("![") and not l.startswith("[") and m:
+                start = start + 1 + j
+                break
+    end = next(i for i, l in enumerate(lines) if l.startswith("Copyright ©"))
+    body = lines[start:end]
+    if is_post:
+        for l in body[:12]:
+            m = re.search(r"\b([A-Z][a-z]+ \d{1,2}, 20\d\d)\b", l)
+            if m:
+                date = m.group(1)
+                break
+    return "\n".join(body), date
+
+
+def scrub(md: str) -> str:
+    out, seen_list_imgs = [], set()
+    for line in md.split("\n"):
+        s = line.strip()
+        if s in ("An error occurred.", "Try again", "Send", "Cancel", "Get directions") or s.startswith(
+            "This site is protected by reCAPTCHA"
+        ):
+            continue
+        if "rs=w:70,h:70" in s:  # carousel thumbnails
+            continue
+        if s.startswith("- ![") or s.startswith("* !["):
+            m = IMG_MD.search(s)
+            if m:
+                key = m.group(2).split("/:/")[0]
+                if key in seen_list_imgs:  # carousel clones
+                    continue
+                seen_list_imgs.add(key)
+        out.append(line)
+    text = "\n".join(out)
+    # GoDaddy contact form leftovers -> shortcode (HubSpot form goes here).
+    text = re.sub(r"#### Contact Us\s*\n\s*Name\s*\n\s*Email\\?\*\s*\n\s*Phone\s*\n", "[jtc_contact_form]\n", text)
+
+    def fix(m):
+        alt = m.group(1)
+        if alt.startswith("//img1.wsimg.com") or re.fullmatch(r"image\d+", alt):
+            alt = ""  # placeholder alt on the live site; TODO real alt text
+        return f"![{alt}]({clean_img_url(m.group(2))})"
+
+    text = IMG_MD.sub(fix, text)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip() + "\n"
+
+
+def to_html(md: str) -> str:
+    html = markdown.markdown(md, extensions=["extra", "sane_lists"])
+    # Lists made only of images (galleries) -> grid.
+    html = re.sub(
+        r"<ul>\s*((?:<li><img[^>]*></li>\s*)+)</ul>",
+        lambda m: '<div class="gallery-grid">' + re.sub(r"</?li>", "", m.group(1)) + "</div>",
+        html,
+    )
+    html = html.replace("<img ", '<img loading="lazy" ')
+    # Internal links: absolute live URLs -> root-relative so they work on any host.
+    html = html.replace(f'href="{SITE}/', 'href="/').replace(f'href="{SITE}"', 'href="/"')
+    return html
+
+
+def main():
+    rows = list(csv.DictReader(open(INV / "urls.csv", encoding="utf-8")))
+    items, missing = [], []
+    for r in rows:
+        f = INV / "pages" / slug_to_file(r["url"])
+        if not f.exists():
+            missing.append(f.name)
+            continue
+        is_post = r["type"] == "blog-post"
+        body, date = extract_body(f.read_text(encoding="utf-8"), is_post)
+        path = r["url"].replace(SITE, "").strip("/")
+        items.append(
+            {
+                "type": "post" if is_post else "page",
+                "kind": r["type"],
+                "path": path,  # '' = home
+                "slug": path.split("/")[-1] if path else "home",
+                "title_tag": r["title"],
+                "description": r["meta_description"],
+                "h1": r["h1"].split(" | ")[0],
+                "date": date,
+                "html": to_html(scrub(body)) if r["type"] != "blog-index" else "",
+            }
+        )
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(items)} items -> {OUT}")
+    if missing:
+        print("MISSING page files:", ", ".join(missing), file=sys.stderr)
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
