@@ -17,7 +17,11 @@ require_once ABSPATH . 'wp-admin/includes/image.php';
 require_once ABSPATH . 'wp-admin/includes/file.php';
 require_once ABSPATH . 'wp-admin/includes/media.php';
 
-$dir = getenv( 'JTC_PHOTO_DIR' ) ?: sys_get_temp_dir() . '/jtc-photos';
+$dir = defined( 'JTC_PHOTO_DIR' ) ? JTC_PHOTO_DIR : ( getenv( 'JTC_PHOTO_DIR' ) ?: sys_get_temp_dir() . '/jtc-photos' );
+// Optional time budget (seconds) so web requests can do the work in resumable chunks.
+$GLOBALS['jtc_deadline']   = defined( 'JTC_TIME_BUDGET' ) ? microtime( true ) + JTC_TIME_BUDGET : 0;
+$GLOBALS['jtc_incomplete'] = false;
+$GLOBALS['jtc_failed']     = array();
 wp_mkdir_p( $dir );
 
 // Alt text per photo from the crawl.
@@ -48,12 +52,17 @@ function jtc_attachment_for( $base, $dir, $alts ) {
 	if ( $found ) {
 		return $found[0];
 	}
+	if ( $GLOBALS['jtc_deadline'] && microtime( true ) > $GLOBALS['jtc_deadline'] ) {
+		$GLOBALS['jtc_incomplete'] = true; // Out of time: leave this photo for the next run.
+		return 0;
+	}
 	$name = rawurldecode( basename( $base ) );
 	$path = $dir . '/' . $name;
 	if ( ! file_exists( $path ) ) {
 		$tmp = download_url( $base, 120 );
 		if ( is_wp_error( $tmp ) ) {
-			echo "  download failed: $name\n";
+			echo "  download failed: $name — " . $tmp->get_error_message() . "\n";
+			$GLOBALS['jtc_failed'][] = $name;
 			return 0;
 		}
 		rename( $tmp, $path );
@@ -144,3 +153,10 @@ if ( $logo_id ) {
 }
 
 echo count( array_filter( $done ) ) . " images in the Media Library.\n";
+if ( $GLOBALS['jtc_incomplete'] ) {
+	echo "INCOMPLETE: run again to continue.\n";
+} elseif ( $GLOBALS['jtc_failed'] ) {
+	echo 'PHOTOS FAILED: ' . count( $GLOBALS['jtc_failed'] ) . " could not be copied (see above). Pages still show them from GoDaddy; run again later.\n";
+} else {
+	echo "ALL PHOTOS DONE.\n";
+}
