@@ -58,6 +58,19 @@ add_action(
 );
 
 /**
+ * The page whose SEO meta applies to the current view (singular pages, or the blog index page).
+ */
+function jtc_seo_source_id() {
+	if ( is_singular() ) {
+		return get_queried_object_id();
+	}
+	if ( is_home() && get_option( 'page_for_posts' ) ) {
+		return (int) get_option( 'page_for_posts' );
+	}
+	return 0;
+}
+
+/**
  * Exact <title> carried over from GoDaddy, stored per page/post in the `_jtc_title` meta.
  * An SEO plugin (Rank Math / Yoast) will take over this job later; the importer writes the same
  * values into both so nothing changes when the plugin is switched on.
@@ -65,13 +78,9 @@ add_action(
 add_filter(
 	'pre_get_document_title',
 	function ( $title ) {
-		if ( is_singular() ) {
-			$custom = get_post_meta( get_queried_object_id(), '_jtc_title', true );
-			if ( $custom ) {
-				return $custom;
-			}
-		}
-		return $title;
+		$id     = jtc_seo_source_id();
+		$custom = $id ? get_post_meta( $id, '_jtc_title', true ) : '';
+		return $custom ? esc_html( $custom ) : $title;
 	}
 );
 
@@ -81,10 +90,8 @@ add_action(
 		if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) ) {
 			return; // The SEO plugin outputs description/OG tags.
 		}
-		if ( ! is_singular() ) {
-			return;
-		}
-		$desc = get_post_meta( get_queried_object_id(), '_jtc_description', true );
+		$id   = jtc_seo_source_id();
+		$desc = $id ? get_post_meta( $id, '_jtc_description', true ) : '';
 		if ( $desc ) {
 			printf( "<meta name=\"description\" content=\"%s\">\n", esc_attr( $desc ) );
 		}

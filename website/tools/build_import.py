@@ -48,6 +48,8 @@ def extract_body(md: str, is_post: bool) -> tuple[str, str | None]:
                 start = start + 1 + j
                 break
     end = next(i for i, l in enumerate(lines) if l.startswith("Copyright ©"))
+    if is_post:  # drop GoDaddy's share bar + "Recent Posts" widget
+        end = next((i for i, l in enumerate(lines) if l.strip() == "Share this post:"), end)
     body = lines[start:end]
     if is_post:
         for l in body[:12]:
@@ -67,6 +69,8 @@ def scrub(md: str) -> str:
         ):
             continue
         if "rs=w:70,h:70" in s:  # carousel thumbnails
+            continue
+        if re.fullmatch(r"\[#\]\([^)]*\)", s) or s.startswith("[All Posts]("):  # GoDaddy anchor/back widgets
             continue
         if s.startswith("- ![") or s.startswith("* !["):
             m = IMG_MD.search(s)

@@ -14,8 +14,10 @@ Anything marked `TODO` is unknown. Never fill it with a guess — ask, or pull i
 | Item | Status |
 |---|---|
 | Hosting | **Undecided** — WordPress.com Business+, or self-hosted (SiteGround / WP Engine / GoDaddy Managed WP). Build so either works; start with a local WordPress copy. |
-| Site inventory (crawl) | **Done 2026-11-30** via Composio/Firecrawl (the session's network blocks the domain directly). 34 URLs → `inventory/urls.csv`. Full page text + image list (510 images, 284 unique) are in the Composio bundle, not yet in this repo. |
-| Photo originals | Not downloaded |
+| Site inventory (crawl) | **Done 2026-11-30** via Composio/Firecrawl (the session's network blocks the domain directly). 34 URLs → `inventory/urls.csv`. |
+| Page text + images.csv | **Copied** into `inventory/pages/` (34 files) and `inventory/images.csv`, byte-identical to the crawl |
+| WordPress build | **v0.1 running locally**: all 34 URLs, titles and descriptions match the live site (verified). Custom theme `wp-content/themes/jtcollective`; content from `tools/build_import.py` → `import/content.json` → `tools/import.php`. |
+| Photo originals | Not downloaded. Pages still hotlink `img1.wsimg.com` (GoDaddy CDN), which dies when GoDaddy is cancelled. |
 | Brief details from the claude.ai planning chat | Partially captured; see section 8 for what's missing |
 
 ---
@@ -134,11 +136,34 @@ Professional photo shoots to download as originals: Summit, Voelz, Madera, Nelso
 
 ---
 
-## 8. Open items
+## 8. Running the local copy
+
+This cloud session can't reach wordpress.org, GitHub downloads or GoDaddy's image CDN. The local copy uses
+WordPress 6.5.5 + SQLite from the npm package `@wp-playground/wordpress-builds` (core CSS/JS assets
+stripped, so wp-admin is mostly unstyled; the front end uses only the theme's own CSS).
+
+```bash
+cd /home/user/wp-local/site && php -S 127.0.0.1:8080 ../router.php   # site at http://localhost:8080
+python3 website/tools/build_import.py                                  # rebuild import/content.json
+php /home/user/wp-local/wpcli.php <script.php>                          # run PHP inside WordPress (no WP-CLI here)
+```
+
+On a real host: install WordPress, upload `wp-content/themes/jtcollective`, set permalinks to
+`/blog/f/%postname%` (no trailing slash, matching GoDaddy), then `wp eval-file tools/import.php`.
+
+### Rebuild v0.1: what's carried over as-is, and what isn't yet
+- Same: every URL, `<title>`, meta description, page text, headings, image alt text, menu structure, footer licenses.
+- Not yet: GoDaddy's visual layouts (hero slideshow, side-by-side image/text sections, review carousel). Pages currently render as one clean column.
+- Not yet: local copies of photos, the logo image, the HubSpot form (`[jtc_contact_form]` placeholder), schema, GA4/GTM.
+
+## 9. Open items
 
 - [ ] Choose hosting
 - [x] Crawl and inventory the live site (34 URLs)
-- [ ] Bring the full page text and image list into `inventory/` (see the note in section 1)
+- [x] Bring the full page text and image list into `inventory/`
+- [x] Import all pages/posts into WordPress with identical URLs, titles and descriptions
+- [ ] Allow `img1.wsimg.com` (and `wordpress.org`) in the environment's network settings so photos can be downloaded into the Media Library
+- [ ] Match GoDaddy section layouts (hero, image/text rows, review carousel)
 - [ ] Download all original photos before GoDaddy is cancelled
 - [ ] Fill the remaining `TODO`s from the planning chat
 - [ ] Edits to the cost blog post
