@@ -13,7 +13,7 @@ Anything marked `TODO` is unknown. Never fill it with a guess — ask, or pull i
 
 | Item | Status |
 |---|---|
-| Hosting | **Undecided** — WordPress.com Business+, or self-hosted (SiteGround / WP Engine / GoDaddy Managed WP). Build so either works; start with a local WordPress copy. |
+| Hosting | **SiteGround** (account created 2026-11-30; site on a temporary domain first) — was: Undecided — WordPress.com Business+, or self-hosted (SiteGround / WP Engine / GoDaddy Managed WP). Build so either works; start with a local WordPress copy. |
 | Site inventory (crawl) | **Done 2026-11-30** via Composio/Firecrawl (the session's network blocks the domain directly). 34 URLs → `inventory/urls.csv`. |
 | Page text + images.csv | **Copied** into `inventory/pages/` (34 files) and `inventory/images.csv`, byte-identical to the crawl |
 | WordPress build | **v0.1 running locally**: all 34 URLs, titles and descriptions match the live site (verified). Custom theme `wp-content/themes/jtcollective`; content from `tools/build_import.py` → `import/content.json` → `tools/import.php`. |
@@ -192,7 +192,20 @@ inner-page headers); dead "Built America" button now links to its blog post; con
   Also configure SMTP (e.g. WP Mail SMTP) so the backup emails actually deliver.
 - Tested locally against a mock HubSpot API (payloads verified) and the no-HubSpot fallback.
 
-## 10. Open items
+## 10. Deploying to SiteGround (chosen host)
+
+SSH/SFTP from the cloud session isn't possible (the sandbox only allows HTTPS through its proxy), so
+deployment is two uploads in wp-admin. Build them with `tools/package.sh` → `dist/`:
+1. `jtcollective-theme.zip` → Appearance → Themes → Add New → Upload Theme → Activate.
+2. `jtc-site-importer.zip` → Plugins → Add New → Upload Plugin → Activate → Tools → JTC Site Import →
+   **Run import**. Builds pages/posts/menus/settings, sets permalinks `/blog/f/%postname%`, turns on
+   "Discourage search engines" (turn off at launch), then copies every photo from GoDaddy in resumable
+   40-second rounds. Safe to re-run. Deactivate + delete the plugin afterwards.
+Tested 2026-11-30 on a blank WordPress: 34/34 URLs/titles/descriptions match, 178 photos copied, no GoDaddy image links.
+Latest zips are also in Google Drive (jacob@jtcollective.net) → "JT Collective Website – Install Files".
+Then on the host: `JTC_HUBSPOT_TOKEN` in wp-config.php, WP Mail SMTP, SG Optimizer caching.
+
+## 11. Open items
 
 - [ ] Choose hosting
 - [x] Crawl and inventory the live site (34 URLs)
