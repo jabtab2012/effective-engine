@@ -1,0 +1,39 @@
+{
+ "path": "/kyles-cedar-ridge",
+ "hero": null,
+ "sections": [
+  {
+   "id": "c62845b9-4409-41dc-97ad-8b21a2266e89",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Kyle's Custom Cedar Ridge</h1>"
+  },
+  {
+   "id": "ea3681bf-53fd-4da8-8e00-5051026f0f2f",
+   "ux": "WidgetBanner",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(0, 0, 0)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2035_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2009_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2032_-2.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div><div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2023_-2.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2028_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2002_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "679e022a-c526-47ae-93c1-e3a0302b737e",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2018_.jpg\" alt=\"Custom Cedar Ridge tiny home staircase with metal railing beside the kitchen\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2002_.jpg\" alt=\"Custom Cedar Ridge tiny home bathroom with dark vanity, towel warmer and toilet\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2032_-2.jpg\" alt=\"Custom Cedar Ridge tiny home kids' loft with cubby shelving and green rug\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2028_.jpg\" alt=\"Custom Cedar Ridge tiny home loft bedroom with knit blanket\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2027_.jpg\" alt=\"Custom Cedar Ridge tiny home pull-out pantry cabinet\"></div>"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "path": "/jareds-cedar-ridge-xl",
+ "hero": null,
+ "sections": [
+  {
+   "id": "05fe5f25-b847-4bfa-bbad-7d6a6538dbf0",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Jared's Cedar Ridge XL</h1>"
+  },
+  {
+   "id": "e6a3afcc-d1c5-4454-a727-4a50392496c8",
+   "ux": "WidgetBanner",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(0, 0, 0)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-1jpg_54204417205_o.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---cholewa---tiny-home---drone-4j.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-19jpg_54204245108_o.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div><div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-17jpg_54204249504_o.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-16jpg_54203998991_o.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---cholewa---tiny-home---drone-19.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "e885b3bb-3325-4f6d-b362-293a4f9ee9db",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-10jpg_54204246939_o.jpg\" alt=\"Custom Cedar Ridge XL tiny home full-length view toward the front door\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-16jpg_54203998991_o.jpg\" alt=\"Custom Cedar Ridge XL tiny home built-in bookshelves over dark wood cabinets\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---cholewa---tiny-home---drone-7j.jpg\" alt=\"Custom Cedar Ridge XL tiny home exterior side view with trailer hitch\" data-w=\"1112\" data-h=\"660\">"
+  },
+  {
+   "id": "90bc6e3d-554e-44aa-a235-d937754fb71f",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---cholewa---tiny-home---drone-2j.jpg\" alt=\"Custom Cedar Ridge XL tiny home exterior with sliding glass doors\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---cholewa---tiny-home---drone-10.jpg\" alt=\"Custom Cedar Ridge XL tiny home metal roof and upper exterior detail\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-29jpg_54203105622_o.jpg\" alt=\"Custom Cedar Ridge XL tiny home gas range with white tile backsplash\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-21jpg_54203103362_o.jpg\" alt=\"Custom Cedar Ridge XL tiny home loft with built-in cubby storage and skylight\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-16jpg_54203998991_o.jpg\" alt=\"Custom Cedar Ridge XL tiny home built-in bookshelves over dark wood cabinets\"></div>"
+  }
+ ]
+}

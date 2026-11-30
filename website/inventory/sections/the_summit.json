@@ -1,0 +1,61 @@
+{
+ "path": "/the-summit",
+ "hero": null,
+ "sections": [
+  {
+   "id": "6c95cf75-6564-46c2-abb2-50d6f00da315",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>The Summit</h1>"
+  },
+  {
+   "id": "75336f57-bd53-474a-a52e-cbca345164ff",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2037%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2062%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2061%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div><div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2010%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2066%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2017%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "94d39861-ad21-4d32-9ccb-f737a32970a4",
+   "ux": "Widget",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(22, 22, 22)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Room to Live, Freedom to Roam</h2><h4>A Real Home, Wherever You Land</h4><p>You want a real one-bedroom home, with a bedroom you can close the door on, a full kitchen and room to breathe, without giving up the freedom of wheels. The Summit gives you 399 sq ft of single-level living with a private bedroom, a bathroom tucked between pocket doors and a 6' French door entry that floods the home with light. Starting at $179k on wheels, or $185k as a CA Title 24 modular.</p><h4>Built Right, Down to the Studs</h4><p>The Summit rides on a 36' deckover trailer with quad 8,000 lb axles and a removable hitch. It's wrapped in 26-gauge standing seam metal with fiber cement accents, sheathed in Zip System, and insulated with R-21 floors, R-15 walls and 2&quot; closed-cell spray foam in the roof. Tempered Anlan windows, an 18,000 BTU dual-head mini split and a roof plumbed for solar come standard. Inside you'll find nickel gap shiplap, maple shaker cabinets with Blum soft-close hardware, butcher block counters, a farmhouse apron sink and a glass corner shower. Every Summit is certified to ANSI A119.5 through Pacific West Associates.</p><h4>Make It Yours</h4><p>Start with the standard build, then add what matters to you: radiant floor heat, quartz countertops, a custom maple bookshelf with picture windows, an LP gas range, a frameless rain-glass shower, an 8' tri-fold accordion door and more. Reach out to start your Summit. We'll build it in our shop and deliver it ready to live in.</p>"
+  },
+  {
+   "id": "19534d9a-da53-4808-b697-6dc2162c8e48",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2013%20.jpg\" alt=\"Summit tiny home open living space with exposed wood beam\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2008%20.jpg\" alt=\"Summit tiny home hanging fireplace and window seat\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2061%20.jpg\" alt=\"Summit tiny home bedroom with under-bed drawers and tall blue storage cabinet\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2064%20.jpg\" alt=\"Summit tiny home bedroom with wood ceiling, mini split and wall sconces\" data-w=\"1112\" data-h=\"660\">"
+  },
+  {
+   "id": "d63477c6-9e28-44fb-8bb9-0dde1aecb062",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2005%20.jpg\" alt=\"//img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2005%20.jpg/:/rs=w:1300,h:800\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2014%20.jpg\" alt=\"Summit tiny home great room with dining table and kitchen\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2042%20.jpg\" alt=\"Summit tiny home bathroom vanity with blue shaker cabinets and vessel sink\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2060%20.jpg\" alt=\"Summit tiny home bedroom with storage drawers built into the bed\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2061%20.jpg\" alt=\"Summit tiny home bedroom with under-bed drawers and tall blue storage cabinet\"></div>"
+  }
+ ]
+}

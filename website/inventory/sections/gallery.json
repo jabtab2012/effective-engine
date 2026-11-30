@@ -1,0 +1,94 @@
+{
+ "path": "/gallery",
+ "hero": null,
+ "sections": [
+  {
+   "id": "12e887dd-be66-47d7-a232-b2fd1828618b",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Gallery</h1>"
+  },
+  {
+   "id": "23925da5-7c8d-4607-b21b-c3bf78827d41",
+   "ux": "WidgetBanner",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(0, 0, 0)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6960.jpeg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2012_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Madera%208-25-25%2040_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div><div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2007_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6305.jpeg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6303.jpeg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "7e9954f7-0067-49dc-b76e-6a7164387cc7",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-28.jpg\" alt=\"Dual loft tiny home exterior with cedar accents\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-40.jpg\" alt=\"Dual loft tiny home black pipe ladder to the loft\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2011_-474f2c6.jpg\" alt=\"Custom man cave tiny home kitchen island and living room with pine walls\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2012_.jpg\" alt=\"Custom man cave tiny home kitchen with open shelving and bathroom door\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2013_.jpg\" alt=\"Custom man cave tiny home view past the staircase and kitchen to the bathroom\"></div>"
+  },
+  {
+   "id": "b5aeee7a-c7a0-4af6-a70c-c950fee20fab",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><h2>The Magnolia</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2020%20-2.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:6\"><h2>The Cedar Ridge</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6331.jpeg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:6\"><h2>The Madera</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Madera%208-25-25%2018_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:6\"><h2>The Summit</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Summit%2011-19-25%2061%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "20542b14-7f4a-4656-b85b-9873c7a23f1f",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><h2>Jared's Cedar Ridge XL</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---cholewa---tiny-home---drone-7j.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><h2>Kyle's Cedar Ridge</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Thomure%204-22-25.%2018_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><h2>Drew's Man Cave</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2010_-d993280.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><h2>Cedar Ridge XL</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-19jpg_54085976782_o.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><h2>Chris' Studio</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6959-18375f4.jpeg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><h2>Mike's Dual Loft</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-34.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "7888f2f7-b7e1-4803-9de1-6500b1c54f80",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-tiny-house-6-16jpg_54203998991_o.jpg\" alt=\"Custom Cedar Ridge XL tiny home built-in bookshelves over dark wood cabinets\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-24jpg_54087104283_o.jpg\" alt=\"Cedar Ridge XL tiny home window bench with built-in storage\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-8jpg_54087174104_o.jpg\" alt=\"Cedar Ridge XL tiny home white kitchen with under-cabinet lighting and range\" data-w=\"1112\" data-h=\"660\">"
+  },
+  {
+   "id": "dd5daaa9-264c-47f4-a169-8d5bb20a43eb",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Videos</h2><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><div class=\"card\"><div class=\"embed\"><iframe src=\"https://youtube.com/embed/wSyt4Qietus?rel=0&amp;showinfo=0&amp;start=0&amp;autoplay=0&amp;loop=0&amp;muted=0&amp;controls=1\" loading=\"lazy\" allowfullscreen title=\"Embedded content\"></iframe></div><h4>Cedar Ridge</h4><p>Our most popular loft model!</p><p class=\"btn-wrap\"><a class=\"btn\" href=\"/cedar-ridge-model\">VIEW DETAILS</a></p></div></div><div class=\"col\" style=\"--w:6\"><div class=\"card\"><div class=\"embed\"><iframe src=\"https://youtube.com/embed/mdbMihlqDD8?rel=0&amp;showinfo=0&amp;start=0&amp;autoplay=0&amp;loop=0&amp;muted=0&amp;controls=1\" loading=\"lazy\" allowfullscreen title=\"Embedded content\"></iframe></div><h4>Mike's Dual Loft</h4><p>This double-loft beauty was our first build, and has lots of windows to bring the outdoors in!</p><p class=\"btn-wrap\"><a class=\"btn\" href=\"/mikes-dual-loft-1\">VIEW DETAILS</a></p></div></div></div>"
+  },
+  {
+   "id": "c4d95f88-4420-4f3c-a6f6-2121f8d5e281",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Instagram</h2><div class=\"row\" data-cols=\"4\"></div>"
+  }
+ ]
+}

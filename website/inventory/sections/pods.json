@@ -1,0 +1,28 @@
+{
+ "path": "/pods",
+ "hero": null,
+ "sections": [
+  {
+   "id": "69ec28b3-38f1-4459-877d-5e04a74388b5",
+   "ux": "Widget",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(22, 22, 22)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/gc-logo-centered.png\" alt=\"Grill &amp; Chill Outdoor Living logo, outdoor kitchen pods by JT Collective\" data-w=\"532\" data-h=\"313\"></div><div class=\"col\" style=\"--w:6\"><h6>From the JT Collective family</h6><p>Where every gathering becomes a getaway. Enclosed outdoor kitchen pods, built with the same craftsmanship as our tiny homes and delivered fully assembled, ready to host.</p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://www.grillandchillliving.com/\">SEE THE CONFIGURATIONS</a></p></div></div>"
+  },
+  {
+   "id": "05536fb9-4111-4a3e-8ff3-663efdb11976",
+   "ux": "Widget",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(0, 0, 0)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Outdoor Kitchen Pods for Tiny Home Living</h1><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/gc-entertainer-web.jpg\" alt=\"Grill &amp; Chill Entertainer outdoor kitchen pod with Blaze grill, Gozney pizza oven and cedar interior\" data-w=\"532\" data-h=\"399\"></div><div class=\"col\" style=\"--w:6\"><h4>Live Bigger Outside</h4><p>Tiny home living is about making room for what matters most. But a compact kitchen can make hosting friends and family feel like a squeeze. That's why we created Grill &amp; Chill: enclosed outdoor kitchen pods that turn your yard into the favorite room of your home. Built with the same care as our tiny homes, each pod arrives fully assembled and ready to host. Lift the full-width door and it becomes a shade awning. When the night is over, close it and walk away; everything stays clean, dry and protected.</p></div></div><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/gc-host-web.jpg\" alt=\"Grill &amp; Chill Host outdoor kitchen pod on a backyard lawn with the awning open\" data-w=\"532\" data-h=\"299\"></div><div class=\"col\" style=\"--w:6\"><h4>Made for Tiny Living</h4><p>A Grill &amp; Chill pod is the perfect companion to a tiny home or ADU. Add living and entertaining space without adding square footage. Keep cooking heat, smoke and grease out of your tiny home. Give Airbnb and vacation rental guests an experience they'll remember and review. And just like our homes, every pod is delivered fully assembled: no construction crews and no months of disruption.</p></div></div><h4>Choose. Order. Enjoy.</h4><p>Pick the pod that matches how you gather. The Nook (from $7.5k) is 6 feet wide with a premium flat top grill, mini fridge and sink. The Host (from $16.5k), our most popular, is 9 feet wide with a Blaze 32&quot; LTE+ grill, LED lighting, bar shelving and a smart TV. The Entertainer (from $22.5k) is 12 feet wide and custom built with a Blaze 40&quot; LTE+ grill and upgraded sound. We build it, deliver it, and you start hosting. Explore every configuration at <a href=\"https://www.grillandchillliving.com/\">Grill &amp; Chill Outdoor Living</a>.</p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://www.grillandchillliving.com/\">EXPLORE GRILL &amp; CHILL PODS</a></p>"
+  }
+ ]
+}

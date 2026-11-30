@@ -110,6 +110,64 @@ def to_html(md: str) -> str:
     return html
 
 
+SECTIONS = INV / "sections"
+
+
+def section_name(path: str) -> str:
+    return (re.sub(r"[^a-z0-9%]+", "_", path.lower()).replace("%", "_").strip("_") or "home") + ".json"
+
+
+def polish(html: str) -> str:
+    """Small fixes to serialized GoDaddy sections."""
+    # Overlay tiles: GoDaddy positions the heading over the photo; move it inside the tile.
+    html = re.sub(
+        r'(<h([1-6])>(?:(?!<h\d|</h\d).)*</h\2>)<div class="tile">(<img class="tile-bg"[^>]*>)<div class="tile-body"></div></div>',
+        r'<div class="tile">\3<div class="tile-body">\1</div></div>',
+        html,
+    )
+    # Review avatars: a lone initial letter.
+    html = re.sub(r"<p>([A-Z])</p>", r'<p class="avatar" aria-hidden="true">\1</p>', html)
+    html = re.sub(r'\sdata-[wh]="\d+"', "", html)
+    html = re.sub(r'alt="(?://img1\.wsimg\.com[^"]*|image\d+)"', 'alt=""', html)  # GoDaddy placeholder alts
+    html = html.replace(f'href="{SITE}/', 'href="/').replace(f'href="{SITE}"', 'href="/"')
+    html = html.replace('href="//', 'href="https://')
+    # Dead GoDaddy buttons (href="#"): link the Built America one to its post, drop the rest.
+    html = re.sub(r'<a class="btn" href="(?:/?#)?">(BUILT AMERICA[^<]*)</a>',
+                  r'<a class="btn" href="/blog/f/jt-collective-tiny-homes-was-featured-in-built-america-magazines">\1</a>', html, flags=re.I)
+    html = re.sub(r'<p class="btn-wrap"><a class="btn" href="(?:/?#)?">[^<]*</a></p>', "", html)
+    html = re.sub(r"<img ", '<img loading="lazy" ', html)
+    return html
+
+
+def sections_html(path: str) -> str | None:
+    f = SECTIONS / section_name(path)
+    if not f.exists():
+        return None
+    data = json.loads(f.read_text(encoding="utf-8"))
+    if not data["sections"]:
+        return None
+    out = []
+    if data.get("hero"):
+        out.append(f'<section class="jtc-hero"><img class="hero-img" src="{data["hero"]}" alt=""></section>')
+    for sec in data["sections"]:
+        cls = ["jtc-sec"]
+        if sec["dark"]:
+            cls.append("is-dark")
+        elif sec["alt"]:
+            cls.append("is-alt")
+        if sec.get("fullBleed"):
+            cls.append("is-bleed")
+        bg = ""
+        if sec.get("bgImg"):
+            cls.append("has-bg")
+            bg = f'<img class="sec-bg" src="{sec["bgImg"]}" alt="" style="--overlay:{sec.get("overlay") or 0.3}">'
+            # The serializer wraps the whole banner in a tile; unwrap it.
+            sec["html"] = re.sub(r'^<div class="tile"><img class="tile-bg"[^>]*><div class="tile-body">(.*)</div></div>$', r"\1", sec["html"], flags=re.S)
+        style = f' style="background-color:{sec["bg"]}"' if sec["dark"] and sec.get("bg") and not sec.get("bgImg") else ""
+        out.append(f'<section class="{" ".join(cls)}"{style}>{bg}<div class="sec-inner">{polish(sec["html"])}</div></section>')
+    return "\n".join(out)
+
+
 def main():
     rows = list(csv.DictReader(open(INV / "urls.csv", encoding="utf-8")))
     items, missing = [], []
@@ -131,7 +189,9 @@ def main():
                 "description": r["meta_description"],
                 "h1": r["h1"].split(" | ")[0],
                 "date": date,
-                "html": to_html(scrub(body)) if r["type"] != "blog-index" else "",
+                "html": ""
+                if r["type"] == "blog-index"
+                else (None if is_post else sections_html(r["url"].replace(SITE, "") or "/")) or to_html(scrub(body)),
             }
         )
     OUT.parent.mkdir(parents=True, exist_ok=True)

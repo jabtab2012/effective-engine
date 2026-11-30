@@ -1,0 +1,17 @@
+{
+ "path": "/blog",
+ "hero": null,
+ "sections": [
+  {
+   "id": "48a4067e-58c1-4f8f-9399-7fdd4a57d5a2",
+   "ux": "Widget",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(22, 22, 22)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Blogs</h1><p>Posts coming soon!</p>"
+  }
+ ]
+}

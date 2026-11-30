@@ -1,0 +1,50 @@
+{
+ "path": "/chris-custom-studio",
+ "hero": null,
+ "sections": [
+  {
+   "id": "2adbe682-b4d4-4fef-ab60-1eeb349c028a",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Chris' Custom Studio</h1>"
+  },
+  {
+   "id": "dbe4232c-eb0b-42c2-9048-8b5a7b68c68b",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6959-18375f4.jpeg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-19jpg_53588141971_o.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_0343-991f451.JPG\" alt=\"\"><div class=\"tile-body\"></div></div></div></div><div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-21jpg_53588353253_o-5a5e30a.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-8jpg_53588598990_o-a5752aa.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-18jpg_53587272372_o-926a2bd.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "9ee05d7a-0986-4da1-92c6-3c31bdcac096",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-12jpg_53588588465_o-07e35a0.jpg\" alt=\"Custom studio tiny home interior with tongue-and-groove wood ceiling and kitchen\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-19jpg_53588141971_o.jpg\" alt=\"Custom studio tiny home farmhouse apron sink under a window\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-16jpg_53588141591_o-63ee2e4.jpg\" alt=\"Custom studio tiny home living area with armchair and built-in cabinets\" data-w=\"1112\" data-h=\"660\">"
+  },
+  {
+   "id": "c52d9e42-b2da-43cf-944e-d6d2c821abd4",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-28jpg_53587273827_o.jpg\" alt=\"Custom studio tiny home hallway view to the bathroom and refrigerator\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-30jpg_53588591115_o.jpg\" alt=\"Custom studio tiny home loft storage space\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6960-e4d4e2c.jpeg\" alt=\"Custom studio tiny home exterior among oak trees at sunset\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6959-18375f4.jpeg\" alt=\"Custom studio tiny home exterior with stained wood siding at sunset\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-15jpg_53588351733_o.jpg\" alt=\"Custom studio tiny home exterior with wood siding and blue roof trim\"></div>"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "path": "/",
+ "hero": "https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2013_.jpg",
+ "sections": [
+  {
+   "id": "3a6cf979-5ac7-454a-96f9-ab6529059a88",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>JT Collective Tiny Homes</h1><div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><h2>Quality Tiny Homes</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6327.jpeg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><h2>Custom Craftsmanship</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2029_-59d7272.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><h2>Built in Clovis, CA</h2><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Madera%208-25-25%2009_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "da7900f9-9501-4b80-b43f-842a8654ef9e",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-5jpg_54087171944_o.jpg\" alt=\"\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>Who We Are</h4><p>Every home tells a story, and yours is just beginning. Maybe it's a backyard ADU that keeps family close, a mountain retreat where you can slow down, or a rental that builds your future. We know the road there can feel overwhelming, from permits to financing to finding a builder you can trust. That's where we come in. As a family-owned, local small business in Clovis, we built our own dream from an old barn in Tollhouse, and now we walk alongside you from first sketch to delivery day, crafting an exceptional home that reflects your needs, your values and the way you want to live. We're a licensed California general building contractor, DMV dealer and manufacturer, and our Park Model RVs are built and certified to ANSI A119.5. Let's build your story together.</p></div></div><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-21jpg_53588353253_o-5a5e30a.jpg\" alt=\"\" data-w=\"532\" data-h=\"266\"></div><div class=\"col\" style=\"--w:6\"><h4>What We Offer</h4><ul><li>Commitment to excellence</li><li>Customized design</li><li>High performance materials</li><li>ADU permittable in many jurisdictions</li><li>Detachable hitch</li><li>ADA compliant options</li><li>Upgrade to heated floors, luxury bathtubs, fire sprinklers, snow load engineering, and more!</li></ul></div></div><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-8jpg_53991181586_o.jpg\" alt=\"\" data-w=\"532\" data-h=\"266\"></div><div class=\"col\" style=\"--w:6\"><h4>What Sets Us Apart</h4><p>We design and craft custom homes with excellence!</p><p>Everything from our design process to our high-performance materials is intentional as we create a home that is built to last, and just right for you.</p></div></div>"
+  },
+  {
+   "id": "01f8e546-4016-4ce4-8e91-a9ca2fed3cd2",
+   "ux": "WidgetBanner",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": "https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Summit%20Home%20AI.png",
+   "overlay": 0.24,
+   "fullBleed": false,
+   "html": "<div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Summit%20Home%20AI.png\" alt=\"\"><div class=\"tile-body\"><h2>Rated 4.9 Stars by Our Clients on Google</h2><div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><p>C</p><h4>Will buy another one</h4><p>&quot;I would recommend this company<br>to anyone looking for a tiny home.<br>The construction was extremely...&quot;</p><p>Read full review</p><p><strong>Cyndi Craner</strong></p></div><div class=\"col\" style=\"--w:4\"><p>C</p><h4>Held my hand every step</h4><p>&quot;Jacob and his team are the real<br>deal. I had never gone through<br>financing a tiny home and he hel...&quot;</p><p>Read full review</p><p><strong>C. C.</strong></p></div><div class=\"col\" style=\"--w:4\"><p>S</p><h4>The real deal</h4><p>&quot;I’ve been blown away by the<br>quality and attention to detail in<br>these tiny homes! From the grou...&quot;</p><p>Read full review</p><p><strong>Simon Parish</strong></p></div></div></div></div>"
+  },
+  {
+   "id": "f754395b-373d-44a0-b764-bb21c1cbba21",
+   "ux": "Widget",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(0, 0, 0)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>As Seen In</h2><h6>Our tiny homes have been featured in</h6><p class=\"btn-wrap\"><a class=\"btn\" href=\"#\">BUILT AMERICA MAGAZINE: THE MODULAR MOVEMENT</a></p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://newatlas.com/tiny-houses/summit-tiny-house-jt-collective/\">NEW ATLAS: THE SUMMIT</a></p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://www.yankodesign.com/2026/09/23/the-tiny-home-design-that-has-americans-rethinking-where-the-bedroom-should-go/\">YANKO DESIGN: THE MAGNOLIA</a></p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://tinyliving.com/tiny-house-builders-california/\">TINY LIVING: BEST BUILDERS IN CALIFORNIA</a></p>"
+  },
+  {
+   "id": "922e742b-4ff6-4033-ba5b-40e865080541",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Contact Us</h2><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><p>1433 Menlo Avenue Ste 102 Clovis, California 93611</p><p>Jacob Brown\n<a href=\"tel:4088253707\">408.825.3707</a>\n<a href=\"mailto:jacob@jtcollective.net\">jacob@jtcollective.net</a></p></div><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2025_.jpg\" alt=\"\" data-w=\"532\" data-h=\"355\"></div></div>"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "path": "/faqs",
+ "hero": null,
+ "sections": [
+  {
+   "id": "cab08158-bc04-45ef-841f-30edfc166d93",
+   "ux": "WidgetBanner",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(22, 22, 22)",
+   "bgImg": "https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_1129.JPEG",
+   "overlay": 0.24,
+   "fullBleed": false,
+   "html": "<div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_1129.JPEG\" alt=\"\"><div class=\"tile-body\"><h1>FAQs</h1></div></div>"
+  },
+  {
+   "id": "3d166b70-8cc1-4610-84da-374fd95c5310",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Frequently Asked Questions</h2><p>Please reach us at <a href=\"mailto:jacob@jtcollective.net\">jacob@jtcollective.net</a> if you cannot find an answer to your question. Planning a build? <a href=\"https://drive.google.com/file/d/1gEtRY2PKPHeJx97mueJHT6FSSpepvUNN/view?usp=sharing\">Download our Tiny Home Planning Checklist</a>.</p><details class=\"faq\"><summary>Do you provide financing?</summary><p>Yes! We offer financing through 21st Mortgage, with low monthly payments for Park Model RV homes that will stay in place on a legally permitted site. Click Apply for Financing on our Financing page, or call Jacob at 408.825.3707 to talk through your options.</p></details><hr><details class=\"faq\"><summary>Do you build custom?</summary><p>Yes! Start from one of our models (Magnolia, Cedar Ridge, Riverbend, Summit or The Duo) and customize it, or design a fully custom home with us. Options include extra bedrooms, roof decks, heated floors, outdoor showers, luxury bathtubs and snow load engineering.</p></details><hr><details class=\"faq\"><summary>What are your certifications?</summary><p>Our Park Model RVs are built to the ANSI A119.5 standard and certified through Pacific West Associates (PWA). Our modular homes are built to California compliance and Title 24 standards. We are also licensed by the California DMV as both a vehicle dealer (License #49299) and a manufacturer (License #47278). And we're a licensed California contractor (CSLB License #1164730).</p></details><hr><details class=\"faq\"><summary>What is your build time?</summary><p>Most homes take 3 to 6 months from signed contract to completion, depending on our current build schedule and your home's options. Construction starts after your $10,000 build deposit, and we send weekly updates along the way. You're always welcome to visit our Clovis shop and see your home being built!</p></details><hr><details class=\"faq\"><summary>Can I permit a tiny home on my property?</summary><p>In many California cities and counties, yes. Tiny homes on wheels can often be permitted as ADUs, and our California-compliant modular homes can generally be placed anywhere a site-built home is allowed. Rules vary by city and county, so check with your local planning department. We're happy to help you figure out what your property allows!</p></details><hr><details class=\"faq\"><summary>Do you handle delivery and set-up?</summary><p>Yes! We deliver throughout the United States. Because every site and distance is different, delivery and set-up are quoted individually for each home. Contact us with your location and we'll put together a quote.</p></details><hr><details class=\"faq\"><summary>What type of hookups do I need for a tiny home?</summary><p>You'll need an electrical connection, a potable water line, and a sewer or septic connection. Our homes come with a standard 50-amp twist-lock RV power connection, or can be upgraded to a 100-amp hardwired connection for a more permanent setup. Gas (typically LP/propane) is available on request, which is especially nice for an instant LP water heater. We'll give you an exact hookup spec sheet for your build.</p></details><hr><details class=\"faq\"><summary>Do you build for my climate?</summary><p>Yes! Every home comes standard with dual-pane tempered windows and 2&quot; of closed-cell spray foam in the ceiling cavity. Full spray foam insulation is available as an upgrade. For mountain and cold-weather sites, we also offer snow load engineering and heated floors.</p></details><hr><details class=\"faq\"><summary>Do your houses stay on wheels?</summary><p>Our tiny homes on wheels are built on a trailer with a detachable hitch. You can keep them mobile, or skirt them and set them in place long-term. If you'd prefer a permanent foundation, our California-compliant, Title 24 modular homes are a great fit.</p></details><hr>"
+  }
+ ]
+}

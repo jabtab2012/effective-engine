@@ -1,0 +1,83 @@
+{
+ "path": "/cedar-ridge-xl",
+ "hero": null,
+ "sections": [
+  {
+   "id": "dac206d2-53e4-40c7-85df-847e551930d1",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>The Cedar Ridge XL</h1><div class=\"card\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-11jpg_54060299708_o.jpg\" alt=\"Modern tiny house on wheels parked outdoors.\" data-w=\"1112\" data-h=\"836\"><p>You're ready to live tiny full time, but you don't want to give up comfort to do it. Nearly 500 sq ft, quartz counters and a full bath make the XL feel like a home, not a compromise.</p></div>"
+  },
+  {
+   "id": "00376b89-102d-405c-88e6-9be6709b99fb",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-19jpg_54085976782_o.jpg\" alt=\"Cedar Ridge XL tiny home full-length interior view with kitchen, loft and wood ceiling\" data-w=\"365\" data-h=\"274\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-24jpg_54087104283_o.jpg\" alt=\"Cedar Ridge XL tiny home window bench with built-in storage\" data-w=\"365\" data-h=\"274\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-12jpg_54086848681_o.jpg\" alt=\"Cedar Ridge XL tiny home living room with picture window and loft storage\" data-w=\"365\" data-h=\"274\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-23jpg_54059188872_o.jpg\" alt=\"Cedar Ridge XL tiny home bathroom vanity with wood cabinet and black faucet\" data-w=\"365\" data-h=\"274\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-8jpg_54087174104_o.jpg\" alt=\"Cedar Ridge XL tiny home white kitchen with under-cabinet lighting and range\" data-w=\"365\" data-h=\"274\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-2jpg_54087084578_o.jpg\" alt=\"Cedar Ridge XL tiny home staircase with metal railing and built-in storage\" data-w=\"365\" data-h=\"274\">"
+  },
+  {
+   "id": "91f81bc0-6788-469e-8dc4-5d0e39bd0e40",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h4>Exterior</h4><p>With its cantilever hardie board accented by grey metal, the Cedar Ridge XL is beautiful and spacious with its large front and upper windows to allow ample natural light and epic views to flood into the home. With two lockable entries, the single door is equipped with a key code deadbolt. The Anlan windows are built to last, and every window is tempered for security.</p>"
+  },
+  {
+   "id": "21027fdb-5672-4740-a0fd-ee99b9eb3c54",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-14jpg_54085972217_o.jpg\" alt=\"\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>Interior</h4><p>With nearly 500 square feet of bright, usable space, the living area is warm and cozy, while the two lofts are roomy and rustic. The main sleeping loft is approximately 100 square feet with a lowered catwalk for easy access. Both lofts have egress windows, and the front loft has storage underneath for the ladder when it's not needed. The front bay also allows for extra storage.</p></div></div><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-8jpg_54087174104_o.jpg\" alt=\"\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>Kitchen</h4><p>The warm wood ceiling and open beams above the kitchen make it feel spacious, and custom cabinets give you plenty of storage space. Appliances include a top-freezer fridge, double induction stove, electric oven and low-profile microwave, all sleek and efficient, allowing for more cabinet space and drawers. The apron sink adds character to the beautiful quartz countertops, while the fixtures and lighting all add to the inviting aesthetic.</p></div></div><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-26jpg_54087191949_o.jpg\" alt=\"\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>Bathroom</h4><p>The spacious bathroom has a custom vanity, full bath/shower, and washer/dryer hookups for either stackable or all-in-one unit.</p></div></div>"
+  },
+  {
+   "id": "175c5305-eca8-4e13-8932-98fcfee4ecaf",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:8\"><h4>Specs &amp; Utilities</h4><p>EXTERIOR - Wrapped with a combination of fiber cement and metal siding.</p><p>DIMENSIONS  - 10' x 34'</p><p>TRAILER -  Three axle trailer equipped with brakes for transportation, a removable hitch, and 8 support jacks for stability.</p><p>HOOKUPS -  50 amp RV plug, potable water spigot, and city sewer or septic within reach will allow the home to be completely functional.</p><p>Starting at $159,000</p><p>Contact us to customize your own Cedar Ridge XL</p></div><div class=\"col\" style=\"--w:4\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-5jpg_54059168287_o.jpg\" alt=\"\" data-w=\"339\" data-h=\"452\"></div></div>"
+  },
+  {
+   "id": "3c44e007-b0fe-414e-bc1c-8c15b7e2e7e7",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": true,
+   "html": "<h2>Cedar Ridge XL Gallery</h2><div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-13jpg_54059220977_o.jpg\" alt=\"Cedar Ridge XL tiny home white tile backsplash detail\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-9jpg_54087299035_o.jpg\" alt=\"Cedar Ridge XL tiny home window seat with natural light\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-1jpg_54087292825_o.jpg\" alt=\"Cedar Ridge XL tiny home ceiling beams, recessed lighting and window detail\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-14jpg_54085972217_o.jpg\" alt=\"Cedar Ridge XL tiny home living room with sofa under the loft\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-27jpg_54086863626_o.jpg\" alt=\"Cedar Ridge XL tiny home open living area with ceiling fan and loft above\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-12jpg_54086848681_o.jpg\" alt=\"Cedar Ridge XL tiny home living room with picture window and loft storage\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-22jpg_54087187369_o.jpg\" alt=\"Cedar Ridge XL tiny home bench seating nook beneath the loft\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-17jpg_54060350253_o.jpg\" alt=\"Cedar Ridge XL tiny home flowers on the kitchen counter\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-27jpg_54060317903_o.jpg\" alt=\"Cedar Ridge XL tiny home kitchen with microwave and oven\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-6jpg_54060424669_o.jpg\" alt=\"Cedar Ridge XL tiny home black pendant light over the kitchen\"></div>"
+  },
+  {
+   "id": "7e4fb7f0-64a8-47d6-9b80-b220b4e41c6d",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Contact Us</h2><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><p>We love creating tiny houses and would love to work with you to create a beautiful tiny home that fits your needs!</p><h4>JT Collective</h4><p>Jacob Brown\n<a href=\"tel:4088253707\">(408) 825-3707</a>\n<a href=\"mailto:jacob@jtcollective.net\">jacob@jtcollective.net</a></p></div><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-18jpg_54059224972_o.jpg\" alt=\"\" data-w=\"532\" data-h=\"399\"></div></div>"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "path": "/vacation-rentals",
+ "hero": null,
+ "sections": [
+  {
+   "id": "5b544ff7-4a42-4207-aefe-5b3c3e6b6579",
+   "ux": "WidgetBanner",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(22, 22, 22)",
+   "bgImg": "https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-22.jpg",
+   "overlay": 0.24,
+   "fullBleed": false,
+   "html": "<div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-22.jpg\" alt=\"\"><div class=\"tile-body\"><h1>We Host Vacation Rentals!</h1><hr><p>Shaver Lake &amp; Capitola, CA</p></div></div>"
+  },
+  {
+   "id": "ed60971a-0959-4886-9e70-d9c8e3ae3519",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Sweet Haven Mountain Retreat</h2><div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Kitchen%201.jpg\" alt=\"\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_0110%20(1).jpg\" alt=\"\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Master%201.jpg\" alt=\"\"></div>"
+  },
+  {
+   "id": "81a89ef9-964e-4b69-9bd5-505180b466f1",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<p class=\"btn-wrap\"><a class=\"btn\" href=\"https://www.airbnb.com/h/sweethaven-shaverlake\">BOOK A VISIT TO SWEET HAVEN</a></p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://www.facebook.com/sweethaven.shaver/\">FACEBOOK</a></p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://www.instagram.com/sweethaven.shaver/\">INSTAGRAM</a></p>"
+  },
+  {
+   "id": "96494da8-1dbe-490d-a461-90fd0a96409c",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Capitola by the Sea</h2><div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_1384.jpg\" alt=\"\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_1416-de69d82.jpg\" alt=\"\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Creek-view%20Capitola.jpg\" alt=\"\"></div>"
+  },
+  {
+   "id": "065d9f50-cc0f-4c84-9d86-f007ed0c0a67",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<p class=\"btn-wrap\"><a class=\"btn\" href=\"https://www.airbnb.com/h/capitola-by-the-sea\">BOOK A STAY AT CAPITOLA BY THE SEA</a></p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://www.instagram.com/capitola_by_the_sea/\">INSTAGRAM</a></p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://www.facebook.com/profile.php?id=61552141824270&amp;mibextid=LQQJ4d\">FACEBOOK</a></p>"
+  }
+ ]
+}

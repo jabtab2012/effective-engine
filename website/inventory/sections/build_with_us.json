@@ -1,0 +1,28 @@
+{
+ "path": "/build-with-us",
+ "hero": null,
+ "sections": [
+  {
+   "id": "b60b600f-2a0c-4d9f-a077-2abcf6643fa4",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Build with us</h1><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-12jpg_53991420028_o.jpg\" alt=\"\"><div class=\"tile-body\"><h3>Connect</h3></div></div><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-18jpg_54059224972_o.jpg\" alt=\"\"><div class=\"tile-body\"><h3>Design</h3></div></div><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-17jpg_54060350253_o.jpg\" alt=\"\"><div class=\"tile-body\"><h3>Build</h3></div></div>"
+  },
+  {
+   "id": "194f636c-66f0-4304-949c-273a2b1c8f60",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:4\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective-5-6jpg_54060424669_o.jpg\" alt=\"\" data-w=\"339\" data-h=\"452\"></div><div class=\"col\" style=\"--w:8\"><h4>1 - Connect</h4><ul><li>Call or message us to start the process.</li><li>Share your vision for your tiny home and talk through options with Jacob</li></ul><p class=\"btn-wrap\"><a class=\"btn\" href=\"/contact-us\">CONTACT US</a></p><h4>2 - Design</h4><ul><li>Work with Jacob to discover and finalize design options</li><li>Complete &amp; sign an itemized build contract &amp; pay a $10,000 build deposit</li></ul><h4>3 - Build</h4><ul><li>Construction begins!</li><li>We'll send you photos of the build progress and keep you updated, and you can stop by to see it in person!</li><li>Progress payments are made at pre-determined stages of the build such as when the trailer arrives (the balance up to 50%), when the walls are up (20%), and when the flooring is installed (20%).</li><li>Upon completion of your home, the final payment is due (10% plus taxes and fees) and it is ready for delivery and set up.</li><li>Start enjoying your new home or investment!</li></ul></div></div>"
+  }
+ ]
+}

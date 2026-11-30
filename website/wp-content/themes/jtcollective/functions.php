@@ -112,3 +112,64 @@ add_shortcode(
 			. '<a href="mailto:' . esc_attr( $b['email'] ) . '">' . esc_html( $b['email'] ) . '</a>.</p></div>';
 	}
 );
+
+/**
+ * Structured data: LocalBusiness on the home page, FAQPage wherever the content has FAQ accordions.
+ * Skipped if an SEO plugin is active (it outputs its own schema).
+ */
+add_action(
+	'wp_head',
+	function () {
+		if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) ) {
+			return;
+		}
+		$graph = array();
+		if ( is_front_page() ) {
+			$b       = jtc_business();
+			$graph[] = array(
+				'@type'                     => 'HomeAndConstructionBusiness',
+				'@id'                       => home_url( '/#business' ),
+				'name'                      => $b['name'],
+				'url'                       => home_url( '/' ),
+				'telephone'                 => $b['phone'],
+				'email'                     => $b['email'],
+				'address'                   => array(
+					'@type'           => 'PostalAddress',
+					'streetAddress'   => $b['street'],
+					'addressLocality' => $b['city'],
+					'addressRegion'   => $b['region'],
+					'postalCode'      => $b['zip'],
+					'addressCountry'  => 'US',
+				),
+				'openingHoursSpecification' => array(
+					'@type'     => 'OpeningHoursSpecification',
+					'dayOfWeek' => array( 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday' ),
+					'opens'     => '08:00',
+					'closes'    => '16:00',
+				),
+				'areaServed'                => array( 'Fresno', 'Clovis', 'Madera', 'Central Valley, California' ),
+				'sameAs'                    => array_values( $b['social'] ),
+			);
+		}
+		if ( is_singular() ) {
+			$content = get_post_field( 'post_content', get_queried_object_id() );
+			if ( preg_match_all( '#<details class="faq"><summary>(.*?)</summary>(.*?)</details>#s', $content, $m, PREG_SET_ORDER ) ) {
+				$q = array();
+				foreach ( $m as $item ) {
+					$q[] = array(
+						'@type'          => 'Question',
+						'name'           => wp_strip_all_tags( html_entity_decode( $item[1] ) ),
+						'acceptedAnswer' => array(
+							'@type' => 'Answer',
+							'text'  => trim( wp_strip_all_tags( html_entity_decode( $item[2] ) ) ),
+						),
+					);
+				}
+				$graph[] = array( '@type' => 'FAQPage', 'mainEntity' => $q );
+			}
+		}
+		if ( $graph ) {
+			echo '<script type="application/ld+json">' . wp_json_encode( array( '@context' => 'https://schema.org', '@graph' => $graph ), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . "</script>\n";
+		}
+	}
+);

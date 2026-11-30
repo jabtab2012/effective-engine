@@ -1,0 +1,28 @@
+{
+ "path": "/our-story",
+ "hero": null,
+ "sections": [
+  {
+   "id": "1f06d6de-3886-4ce7-a47e-7ea3ed7dbab2",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Who we are</h1><div class=\"card\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Jacob%20and%20Thais%20Image.jpeg\" alt=\"Smiling couple outdoors on a cloudy day with trees in the background.\" data-w=\"532\" data-h=\"532\"><p>Jacob runs point for JT Collective. He developed a love for carpentry in high school, building luxury custom kitchen cabinets. He later grew his experience to include general construction, finish carpentry, electrical, roofing,  glazing, superintending, and more. He has a knack for attention to detail, and has always found joy in working with both his head and his hands.</p></div><div class=\"card\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/John%20%26%20Lori.jpeg\" alt=\"A smiling middle-aged couple posing indoors, both wearing glasses.\" data-w=\"532\" data-h=\"532\"><p>John is a highly skilled, third-generation carpenter with almost two decades of experience as a residential home inspector. He has his plumbing, electrical, and general contractor’s licenses all in his bag of tools. He’s the Optimus Maximus of carpenters, and brings uncompromising  experience and integrity to the team.</p></div>"
+  },
+  {
+   "id": "6b24dab7-b502-4ef7-8cab-86f8bf7a998d",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Our Story</h2><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_1128.JPEG\" alt=\"\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>The Dream</h4><p>Owners Jacob and Thaïs, along with their four children, lived in the foothills of the Sierra Nevada. While managing Airbnbs in several California locations, we began to dream of creating custom tiny homes on wheels. We were excited about how tiny homes on wheels can provide unique opportunities for housing, as well as vacation homes and rentals.</p></div></div><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_2678.jpg\" alt=\"\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>Our Start</h4><p>We started building our first tiny home in an old 800 sq ft barn on family property in Tollhouse, CA, with no power or cell phone service. It was certainly an adventure, challenge, and blessing, but several dreamy tiny homes became a reality in this old barn, and we are thankful for the start it gave us!</p></div></div><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_7135.jpeg\" alt=\"\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>Where We Are Now</h4><p>Now we are building tiny homes in our shop in Clovis, CA (that has power and phone reception!), located conveniently off Highway 168. Stop by to meet us and see progress on our current builds!</p></div></div>"
+  }
+ ]
+}

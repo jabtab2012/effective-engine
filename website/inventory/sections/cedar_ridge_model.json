@@ -1,0 +1,83 @@
+{
+ "path": "/cedar-ridge-model",
+ "hero": null,
+ "sections": [
+  {
+   "id": "ed4e15ae-da10-4361-a2b3-228d38cd9185",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>The Cedar Ridge</h1><p>Your backyard, rental property or weekend land has room for more, but not for a two-year construction project. The Cedar Ridge delivers the quintessential tiny house vibe, with two cozy lofts and a warm wood-look exterior, and it arrives fully built so you can start living, or start earning, right away.</p><div class=\"embed\"><iframe src=\"https://youtube.com/embed/wSyt4Qietus?rel=0&amp;showinfo=0&amp;start=0&amp;autoplay=0&amp;loop=0&amp;muted=0&amp;controls=1\" loading=\"lazy\" allowfullscreen title=\"Embedded content\"></iframe></div>"
+  },
+  {
+   "id": "1e0bd4a6-a541-4ef9-b00c-4a6ed5fcaa8c",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6323.jpeg\" alt=\"Cedar Ridge tiny home kitchen with farmhouse sink and large window\" data-w=\"365\" data-h=\"243\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6303.jpeg\" alt=\"Cedar Ridge tiny home living room with ladder to the front loft\" data-w=\"365\" data-h=\"243\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-8jpg_53991181586_o.jpg\" alt=\"Cedar Ridge tiny home kitchen with range and view to the living room\" data-w=\"365\" data-h=\"243\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-5jpg_53990293722_o.jpg\" alt=\"Cedar Ridge tiny home interior with storage stairs and loft railing\" data-w=\"365\" data-h=\"256\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-10jpg_53991494704_o.jpg\" alt=\"Cedar Ridge tiny home living room with leather sofa and round mirror\" data-w=\"365\" data-h=\"243\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-18jpg_53990296457_o.jpg\" alt=\"Cedar Ridge tiny home loft with wood floor and railing\" data-w=\"365\" data-h=\"274\">"
+  },
+  {
+   "id": "079e87f6-fb04-4d4d-b284-4ade0a3add55",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Cedar Ridge Details</h2><div class=\"card\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6304-153c2d0.jpeg\" alt=\"Cedar Ridge tiny home exterior on a hillside at sunset\" data-w=\"1112\" data-h=\"556\"><h4>Exterior</h4><p>With its rustic wood-look cantilever, accented by dark grey metal, the Cedar Ridge is a blend of rustic and durable. Large front and upper windows allow ample natural light and epic views to flood into the home. With two lockable entries, the single door is equipped with a key code deadbolt. Our dual pane windows are built to last, and every window is tempered for security.</p></div>"
+  },
+  {
+   "id": "d3df1999-5b71-4098-ae1a-673370557157",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20Tiny%20House%202-1.jpg\" alt=\"Cedar Ridge tiny home living room with loft ladder and leather sofa\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>Interior</h4><p>With approximately 360 square feet of bright, usable space, the living area is warm and cozy, while the two lofts are roomy and rustic. The main sleeping loft is approximately 80 square feet with a lowered catwalk for easy access. Both lofts allow for sleeping with their egress windows, and the front loft has storage underneath for the ladder when it's not needed. The front bay also allows for extra storage.</p></div></div><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6318.jpeg\" alt=\"Cedar Ridge tiny home kitchen with farmhouse sink and breakfast bar\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>Kitchen</h4><p>The warm wood ceiling and open beams above the kitchen make it feel more spacious, and the cabinets give you sufficient storage space. Washer/dryer hookups are included, along with the top-freezer fridge. The double induction stove and low profile microwave are sleek and efficient, allowing for more cabinet space and drawers. The apron sink adds character to the crafted butcher block counter, while the fixtures and lighting all add to the inviting farmhouse aesthetic.</p></div></div><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6321.jpeg\" alt=\"Cedar Ridge tiny home bathroom vanity with round mirror\" data-w=\"532\" data-h=\"400\"></div><div class=\"col\" style=\"--w:6\"><h4>Bathroom</h4><p>The bathroom has a large shower and a custom vanity, with two niches in the wall for extra storage.</p></div></div>"
+  },
+  {
+   "id": "d16fb9dc-d835-4c8a-9900-9518ca284a3a",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:8\"><h4>Specs &amp; Utilities</h4><p>EXTERIOR - Wrapped with a gorgeous combination of wood-look siding or fiber cement, along with metal siding.</p><p>DIMENSIONS  - 8.5' x 30'</p><p>TRAILER -  Three axle trailer equipped with brakes for transportation and pier jacks for added stability.</p><p>HOOKUPS -  50 amp RV plug, potable water spigot, and city sewer or septic within reach will allow the home to be completely functional.</p><p>Starting at $129,000</p><p>Contact us to customize your own Cedar Ridge!</p></div><div class=\"col\" style=\"--w:4\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6331.jpeg\" alt=\"\" data-w=\"339\" data-h=\"452\"></div></div>"
+  },
+  {
+   "id": "23d2bf39-b5df-4f9b-b02e-e335ecf1f9ab",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Cedar Ridge Gallery</h2><div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6331.jpeg\" alt=\"Cedar Ridge tiny home exterior with dark metal siding and wood-look cantilever\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6304.jpeg\" alt=\"Cedar Ridge tiny home tiny home on wheels at sunset in the foothills\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-11jpg_53991415313_o.jpg\" alt=\"Cedar Ridge tiny home kitchen with stainless range and white subway tile\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-13jpg_53991497664_o.jpg\" alt=\"Cedar Ridge tiny home kitchen and living area with wood ceiling and pendant light\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-8jpg_53991181586_o.jpg\" alt=\"Cedar Ridge tiny home kitchen with range and view to the living room\"></div>"
+  },
+  {
+   "id": "0324fdad-b935-4ebb-8549-7e714958f552",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Contact Us</h2><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><p>We love creating tiny houses and would love to work with you to create a beautiful tiny home that fits your needs!</p><h4>JT Collective</h4><p>Jacob Brown\n<a href=\"tel:4088253707\">(408) 825-3707</a>\n<a href=\"mailto:jacob@jtcollective.net\">jacob@jtcollective.net</a></p></div><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6303.jpeg\" alt=\"\" data-w=\"532\" data-h=\"355\"></div></div>"
+  }
+ ]
+}

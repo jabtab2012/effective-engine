@@ -1,0 +1,50 @@
+{
+ "path": "/drews-man-cave",
+ "hero": null,
+ "sections": [
+  {
+   "id": "47803d03-75dd-452e-82a4-30c91052e92a",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Drew's Man Cave</h1>"
+  },
+  {
+   "id": "a8df6323-919d-41e5-9a25-1b68cfaf4ddc",
+   "ux": "WidgetBanner",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(0, 0, 0)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2048_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2022_-2.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2007_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div><div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2025_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2032_-90df10b.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2013_.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "3bf646c4-f443-43ac-bbd2-9bd6668b2f87",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2012_.jpg\" alt=\"Custom man cave tiny home kitchen with open shelving and bathroom door\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2022_-2.jpg\" alt=\"Custom man cave tiny home dark green cabinetry beside the staircase\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2002_.jpg\" alt=\"Custom man cave tiny home living room with leather sofa and cowhide rug\" data-w=\"1112\" data-h=\"660\">"
+  },
+  {
+   "id": "078b0c0a-90ca-4e9b-afd4-e718225b0734",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2047_.jpg\" alt=\"Custom man cave tiny home office nook with lamp and highland cow print\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2008_.jpg\" alt=\"Custom man cave tiny home coffee mug and books on a side table\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2048_.jpg\" alt=\"Custom man cave tiny home built-in desk with notebook and wall art\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2033_.jpg\" alt=\"Custom man cave tiny home loft bedroom with built-in cubbies\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2031_.jpg\" alt=\"Custom man cave tiny home loft bedroom with skylight\"></div>"
+  }
+ ]
+}

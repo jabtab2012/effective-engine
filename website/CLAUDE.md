@@ -153,10 +153,28 @@ On a real host: install WordPress, upload `wp-content/themes/jtcollective`, set 
 followed by `JTC_PHOTO_DIR=<photos folder> wp eval-file tools/localize_images.php` (downloads any missing photos itself).
 Local dev: `DISABLE_WP_CRON` and `WP_HTTP_BLOCK_EXTERNAL` are on, and the server runs with `PHP_CLI_SERVER_WORKERS=4` (otherwise loopback requests hang the single-threaded server).
 
+### Layout rebuild (v0.2)
+`tools/serialize_live.js` opens each live GoDaddy page in a real browser and serializes what a visitor
+sees into clean HTML sections (`inventory/sections/*.json`): hero photo, dark/light/background-photo bands,
+column grids, photo tiles with overlay headings, review/model cards, slideshows, FAQ accordions (`<details>`),
+buttons. `tools/build_import.py` turns those into page content (falls back to the markdown export for
+/the-madera, /financing and blog posts), and the theme's `style.css` styles them to match.
+Raw live HTML is cached in `inventory/html/`. Pipeline:
+
+```bash
+node website/tools/serialize_live.js            # needs jtcollectivetinyhomes.com reachable
+python3 website/tools/build_import.py
+php wpcli.php run_import.php run_loc.php        # import.php then localize_images.php
+```
+
+Deliberate differences from GoDaddy: dark header (the logo is white and was invisible on GoDaddy's white
+inner-page headers); dead "Built America" button now links to its blog post; contact forms are a
+`[jtc_contact_form]` placeholder until HubSpot; LocalBusiness + FAQPage schema added.
+
 ### Rebuild v0.1: what's carried over as-is, and what isn't yet
 - Same: every URL, `<title>`, meta description, page text, headings, image alt text, menu structure, footer licenses.
-- Not yet: GoDaddy's visual layouts (hero slideshow, side-by-side image/text sections, review carousel). Pages currently render as one clean column.
-- Not yet: local copies of photos, the logo image, the HubSpot form (`[jtc_contact_form]` placeholder), schema, GA4/GTM.
+- Done in v0.2: GoDaddy's visual layouts (see above).
+- Not yet: the HubSpot form (`[jtc_contact_form]` placeholder), GA4/GTM, SEO plugin.
 
 ## 9. Open items
 
@@ -168,7 +186,8 @@ Local dev: `DISABLE_WP_CRON` and `WP_HTTP_BLOCK_EXTERNAL` are on, and the server
 - [x] Photos downloaded and moved into the Media Library (`tools/localize_images.php`)
 - [ ] Back up the original photos somewhere permanent (Google Drive / Dropbox) before cancelling GoDaddy
 - [ ] Upgrade the local copy to current WordPress from wordpress.org
-- [ ] Match GoDaddy section layouts (hero, image/text rows, review carousel)
+- [x] Match GoDaddy section layouts (hero, image/text rows, reviews, galleries, FAQ accordions)
+- [ ] /the-madera and /financing still use the plain text layout (serializer found no sections there)
 - [ ] Download all original photos before GoDaddy is cancelled
 - [ ] Fill the remaining `TODO`s from the planning chat
 - [ ] Edits to the cost blog post

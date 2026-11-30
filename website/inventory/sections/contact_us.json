@@ -1,0 +1,28 @@
+{
+ "path": "/contact-us",
+ "hero": null,
+ "sections": [
+  {
+   "id": "6dbb3411-b559-42e0-a1f8-d62e2d851066",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Contact Us</h1><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><p>1433 Menlo Avenue Ste 102, Clovis, CA 93611</p><p>Jacob Brown\n<a href=\"tel:4088253707\">408.825.3707</a>\n<a href=\"mailto:jacob@jtcollective.net\">jacob@jtcollective.net</a></p></div><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/jt-collective---pre-show-8jpg_53990294412_o.jpg\" alt=\"\" data-w=\"532\" data-h=\"399\"></div></div>"
+  },
+  {
+   "id": "40ec5021-ba7c-4a7e-9ed2-a29892fa22e9",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Social Media</h2>"
+  }
+ ]
+}

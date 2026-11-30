@@ -62,7 +62,8 @@ function jtc_attachment_for( $base, $dir, $alts ) {
 	$tmp = wp_tempnam( $name );
 	copy( $path, $tmp );
 	$file = array(
-		'name'     => sanitize_file_name( $name ),
+		// Non-ASCII characters (e.g. the narrow no-break space in macOS screenshot names) break URLs.
+		'name'     => sanitize_file_name( preg_replace( '/[^\x20-\x7E]+/u', '-', $name ) ),
 		'tmp_name' => $tmp,
 	);
 	$id = media_handle_sideload( $file, 0, null, array( 'post_title' => pathinfo( $name, PATHINFO_FILENAME ) ) );
@@ -103,11 +104,23 @@ foreach ( $posts as $p ) {
 				return $m[0];
 			}
 			$first = $first ?: $id;
-			$url   = wp_get_attachment_image_url( $id, 'large' );
 			$attrs = $m[1] . $m[3];
-			$attrs = preg_replace( '/\sclass="[^"]*"/', '', $attrs );
+			$keep  = '';
+			if ( preg_match( '/\sclass="([^"]*)"/', $attrs, $cm ) ) {
+				$keep  = trim( preg_replace( '/\bwp-image-\d+\b/', '', $cm[1] ) ) . ' ';
+				$attrs = str_replace( $cm[0], '', $attrs );
+			}
+			// Use the alt text stored on the attachment when the page had none.
+			if ( preg_match( '/\salt=""/', $attrs ) ) {
+				$alt = get_post_meta( $id, '_wp_attachment_image_alt', true );
+				if ( $alt && ! preg_match( '/(tile-bg|sec-bg|hero-img)/', $keep ) ) {
+					$attrs = str_replace( ' alt=""', ' alt="' . esc_attr( $alt ) . '"', $attrs );
+				}
+			}
+			$size = preg_match( '/(sec-bg|hero-img)/', $keep ) ? 'full' : 'large';
+			$url  = wp_get_attachment_image_url( $id, $size );
 			// wp-image-ID lets WordPress add srcset/sizes and width/height automatically.
-			return '<img' . $attrs . ' src="' . esc_url( $url ) . '" class="wp-image-' . $id . '">';
+			return '<img' . $attrs . ' src="' . esc_url( $url ) . '" class="' . esc_attr( $keep . 'wp-image-' . $id ) . '">';
 		},
 		$html
 	);

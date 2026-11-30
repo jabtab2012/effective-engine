@@ -1,0 +1,61 @@
+{
+ "path": "/the-magnolia",
+ "hero": null,
+ "sections": [
+  {
+   "id": "824f07cf-6794-4a5a-a0f2-194dece68ba3",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>The Magnolia</h1>"
+  },
+  {
+   "id": "bd2e7ab5-34b1-4b4f-b3a2-7d1fea3632ed",
+   "ux": "Widget",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(0, 0, 0)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Quality Without the Luxury Price Tag</h2><h4>A Home That's Truly Yours</h4><p>You want a home that's well built and beautiful, without stretching your budget to get there. The Magnolia keeps it simple with the essentials you need, crafted with the same care and materials that go into every JT Collective home, starting at $105k.</p><h4>Built Right, Down to the Studs</h4><p>Every Magnolia sits on an 8.5' x 26' dual-axle trailer with a removable hitch, and is finished with a 26-gauge standing seam metal roof (plumbed for solar), board-and-batten and lap siding, and tempered Anlan windows. Inside you'll find R-21 floor and R-15 wall and roof insulation, a 9,000 BTU mini split for heating and cooling, custom-built shaker cabinets with butcher block counters, and a 36&quot; shower. Every home is certified to ANSI A119.5 through Pacific West Associates.</p><h4>Make It Yours</h4><p>Start with the essentials, then add what matters to you: Zip System sheathing, radiant floor heat, a skylight over the loft, an LP gas range and more. Reach out to start your Magnolia. We'll build it in our shop and deliver it ready to live in.</p>"
+  },
+  {
+   "id": "82d66ec0-a590-42c4-a648-17544ca6951e",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2022%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2029%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2002%20.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div><div class=\"row\" data-cols=\"3\"><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2014%20-2.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2008%20-2.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div><div class=\"col\" style=\"--w:4\"><div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2009%20-2.jpg\" alt=\"\"><div class=\"tile-body\"></div></div></div></div>"
+  },
+  {
+   "id": "af0c21c0-516a-4a9e-957f-fa27b3683564",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2020%20-2.jpg\" alt=\"Magnolia tiny home galley kitchen with stacked washer and dryer\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2031%20.jpg\" alt=\"Magnolia tiny home loft bedroom with cozy bedding\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2016%20.jpg\" alt=\"Magnolia tiny home kitchen with butcher block counters and two-burner cooktop\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2003%20.jpg\" alt=\"Magnolia tiny home living room with leather sofa and plants\" data-w=\"1112\" data-h=\"660\">"
+  },
+  {
+   "id": "b07277ad-b2c4-40c9-98c7-78da87674595",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2026%20.jpg\" alt=\"Magnolia tiny home bathroom with floating sink and shower curtain\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2008%20-2.jpg\" alt=\"Magnolia tiny home kitchen with bar stool and loft stairs\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2031%20.jpg\" alt=\"//img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2031%20.jpg/:/rs=w:1300,h:800\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2022%20.jpg\" alt=\"Magnolia tiny home bathroom with floating sink and shower curtain\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JTC%20Voelz%2011-19-25%2024%20.jpg\" alt=\"Magnolia tiny home bathroom sink with brushed nickel faucet\"></div>"
+  }
+ ]
+}

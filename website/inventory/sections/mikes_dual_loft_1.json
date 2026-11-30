@@ -1,0 +1,72 @@
+{
+ "path": "/mikes-dual-loft-1",
+ "hero": null,
+ "sections": [
+  {
+   "id": "f6f302a7-cf78-40c8-a094-9936b8d548b9",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>Mike's Dual Loft</h1><div class=\"embed\"><iframe src=\"https://youtube.com/embed/mdbMihlqDD8?rel=0&amp;showinfo=0&amp;start=0&amp;autoplay=0&amp;loop=0&amp;muted=0&amp;controls=1\" loading=\"lazy\" allowfullscreen title=\"Embedded content\"></iframe></div>"
+  },
+  {
+   "id": "e9d20828-3eb9-4394-830d-b6ceec73e7d3",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"card\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-28.jpg\" alt=\"\" data-w=\"532\" data-h=\"400\"><ul><li>360 square feet of functional space</li><li>Cedar &amp; metal siding</li><li>Lockable single door &amp; slider</li><li>Exterior outlet connected to indoor switch for festive or string lights.</li><li>Bright living space with many windows</li></ul></div><div class=\"card\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-49.jpg\" alt=\"\" data-w=\"532\" data-h=\"400\"><ul><li>One sleeping loft and one reading or storage loft.</li><li>Hidden storage under bay windows</li><li>Pipe ladder to the reading loft</li><li>Farmhouse sink</li><li>Butcher block countertops</li><li>Three axle trailer equipped with stabilizing pipe jacks</li></ul></div>"
+  },
+  {
+   "id": "34a835f5-bbb0-434f-98e2-80303a51a5f0",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-49.jpg\" alt=\"Dual loft tiny home full-length kitchen with breakfast bar stools and open shelving\" data-w=\"365\" data-h=\"243\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-48.jpg\" alt=\"Dual loft tiny home living room with leather sofa and round mirror\" data-w=\"365\" data-h=\"243\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-43.jpg\" alt=\"Dual loft tiny home view from the loft over the living room and wood ceiling\" data-w=\"365\" data-h=\"243\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-45-4181d38.jpg\" alt=\"Dual loft tiny home loft bedroom with skylight\" data-w=\"365\" data-h=\"243\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-37.jpg\" alt=\"Dual loft tiny home kitchen sink with a view of green hills\" data-w=\"365\" data-h=\"243\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-34.jpg\" alt=\"Dual loft tiny home full-length view of kitchen and living area\" data-w=\"365\" data-h=\"243\">"
+  },
+  {
+   "id": "4c72f335-4f95-484f-805c-0577158b4af9",
+   "ux": "WidgetBanner",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-34.jpg\" alt=\"Dual loft tiny home full-length view of kitchen and living area\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-27.jpg\" alt=\"Dual loft tiny home exterior with dark board-and-batten siding in a green field\" data-w=\"1112\" data-h=\"660\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-48.jpg\" alt=\"Dual loft tiny home living room with leather sofa and round mirror\" data-w=\"1112\" data-h=\"660\">"
+  },
+  {
+   "id": "505894e0-0a9e-4b88-9735-ea5676f815bb",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"slideshow\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-12.jpg\" alt=\"Dual loft tiny home exterior with cedar end wall and dark board-and-batten\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-39.jpg\" alt=\"Dual loft tiny home TV wall beside the pipe ladder\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-34.jpg\" alt=\"Dual loft tiny home full-length view of kitchen and living area\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-49.jpg\" alt=\"Dual loft tiny home full-length kitchen with breakfast bar stools and open shelving\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-37.jpg\" alt=\"Dual loft tiny home kitchen sink with a view of green hills\"></div>"
+  },
+  {
+   "id": "393dfb13-b987-43cb-ba93-994031f574c5",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Contact Us</h2><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><h4>We would love to hear from you!</h4><p>We love creating tiny houses and would love to work with you to create a beautiful tiny home that fits your needs!</p><h4>JT Collective</h4><p>Jacob Brown\n<a href=\"tel:4088253707\">(408) 825-3707</a>\n<a href=\"mailto:jacob@jtcollective.net\">jacob@jtcollective.net</a></p></div><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/JT%20Collective%20-%20First%20Tiny%20House-37.jpg\" alt=\"\" data-w=\"532\" data-h=\"355\"></div></div>"
+  }
+ ]
+}

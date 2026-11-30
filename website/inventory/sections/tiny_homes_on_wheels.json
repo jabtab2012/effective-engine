@@ -1,0 +1,61 @@
+{
+ "path": "/tiny-homes-on-wheels",
+ "hero": null,
+ "sections": [
+  {
+   "id": "77f7e439-7ee7-46a4-8dae-50b9e7bc0a08",
+   "ux": "WidgetBanner",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": "https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6304-153c2d0.jpeg",
+   "overlay": 0.18,
+   "fullBleed": false,
+   "html": "<div class=\"tile\"><img class=\"tile-bg\" src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6304-153c2d0.jpeg\" alt=\"\"><div class=\"tile-body\"><h1>Tiny Home Models</h1></div></div>"
+  },
+  {
+   "id": "7c65dd99-9043-406a-bdb9-94b97289f978",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"card\"><h4>Magnolia</h4><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Image%209-10-24%20at%208.11%E2%80%AFPM.jpeg\" alt=\"\" data-w=\"532\" data-h=\"188\"><p><strong>Single Loft</strong></p><p><strong>8.5 or 10 x 26'</strong></p><p><strong>Starting at 105k</strong></p><p>You want a place of your own without a mortgage that owns you. The Magnolia's single loft and simple, smart layout give you freedom on wheels at the most approachable price in our lineup.</p><p class=\"btn-wrap\"><a class=\"btn\" href=\"/the-magnolia\">SEE DETAILS</a></p></div><div class=\"card\"><h4>Cedar Ridge</h4><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Screenshot%202024-09-10%20at%208.03.33%E2%80%AFPM.jpeg\" alt=\"\" data-w=\"532\" data-h=\"174\"><p><strong>Double Loft</strong></p><p><strong>8.5 x 30 or 10 x 34 XL</strong></p><p><strong>Starting from 129k and 159k for the XL</strong></p><p>Your backyard, rental property or weekend land has room for more, but not for a two-year construction project. The Cedar Ridge delivers the quintessential tiny house vibe, with two cozy lofts and a warm wood-look exterior, and it arrives fully built so you can start living, or start earning, right away.</p><p class=\"btn-wrap\"><a class=\"btn\" href=\"/cedar-ridge-model\">SEE DETAILS</a></p></div>"
+  },
+  {
+   "id": "c63fc7ff-227a-421c-afdd-361a26170d70",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"card\"><h4>Riverbend</h4><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Image%209-12-24%20at%207.41%E2%80%AFAM.jpeg\" alt=\"\" data-w=\"532\" data-h=\"192\"><p><strong>1 Bedroom</strong></p><p><strong>12 x 33</strong></p><p><strong>Starting at 175k </strong></p><p>You've outgrown loft ladders but still want the freedom of a tiny home. The Riverbend puts everything on one level with a true main-floor bedroom, so every day is easy.</p></div><div class=\"card\"><h4>Summit</h4><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Summit.jpg\" alt=\"\" data-w=\"532\" data-h=\"167\"><p><strong>1 Bedroom</strong></p><p><strong>12 x 37 </strong></p><p><strong>Starting at 179k </strong></p><p>You want a real one-bedroom home that can go where life takes you, or stay put as a permanent ADU. The Summit comes on a trailer or as a CA Title 24 modular, so you choose the path and we build the home.</p><p class=\"btn-wrap\"><a class=\"btn\" href=\"/the-summit\">SEE DETAILS</a></p></div>"
+  },
+  {
+   "id": "92810f49-8b7b-4bdf-bab3-34b365ac7093",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"card\"><h4>The Duo</h4><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Screenshot%202026-05-29%20at%201.52.09%E2%80%AFPM.png\" alt=\"\" data-w=\"725\" data-h=\"242\"><p><strong>2 Bedroom 1 Bath</strong></p><p><strong>10 x 40</strong></p><p><strong>Starting at 185k </strong></p><p>Your family, or your rental guests, need their own space. With two bedrooms in a 10 x 40 footprint, the Duo gives everyone room to breathe without the cost of a full-size home.</p></div>"
+  },
+  {
+   "id": "007651a9-aa4e-40f2-83dc-f92e9221b8ef",
+   "ux": "Widget",
+   "dark": false,
+   "alt": false,
+   "bg": "rgb(255, 255, 255)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/IMG_6959.jpeg\" alt=\"\" data-w=\"640\" data-h=\"480\"></div><div class=\"col\" style=\"--w:6\"><h2>Design a Custom Home</h2><p>We love to create! If our models aren't what you are looking for, work with us to design a fully custom home  – include anything from multiple bedrooms, to roof decks, to heated floors and outdoor showers!</p><p class=\"btn-wrap\"><a class=\"btn\" href=\"/build-with-us\">VIEW DETAILS</a></p></div></div>"
+  }
+ ]
+}

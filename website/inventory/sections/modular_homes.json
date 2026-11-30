@@ -1,0 +1,50 @@
+{
+ "path": "/modular-homes",
+ "hero": null,
+ "sections": [
+  {
+   "id": "9b5140da-a8f1-415b-a6ad-ea71409cf021",
+   "ux": "Widget",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(22, 22, 22)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h1>CA Modular Units</h1><div class=\"row\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><div class=\"card\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Summit%20Home%20AI.png\" alt=\"Modern tiny house with wood and dark paneling surrounded by greenery.\" data-w=\"532\" data-h=\"266\"><h4>THE SUMMIT</h4><p>You want a real one-bedroom home that can go where life takes you, or stay put as a permanent ADU. The Summit comes on a trailer or as a CA Title 24 modular, so you choose the path and we build the home.</p><p><strong>SPECS:</strong></p><ul><li>Starting at $185,000</li><li>1 bed 1 bath</li><li>400 sq'</li><li>Double Entry doors</li><li>Bedroom closet</li><li>Dual roof pitches</li><li>Standard Appliances: stove, hood vent, refrigerator, dishwasher, washer dryer connections</li><li>Exceptional Anlan dual pane, all tempered windows</li><li>Shiplap or smooth panel interior</li><li>Combination 26 ga. standing seam metal and wood look exterior siding; fully metal wrapped fascia for no ongoing maintenance</li><li>Build Science: Zip System shear wall and roof decking, 2&quot; closed cell spray foam ceiling cavity, plus added insulation.</li><li>Upgrade options for added cabinetry, entertainment centers, kitchen islands, appliances, all black windows and other aesthetic options.</li><li>CA Title 24 Compliant</li></ul><p class=\"btn-wrap\"><a class=\"btn\" href=\"mailto:jacob@jtcollective.net\">LEARN MORE</a></p></div></div><div class=\"col\" style=\"--w:6\"><div class=\"card\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Tessoro%20Modular.png\" alt=\"Modern house with white and wooden exterior, surrounded by greenery.\" data-w=\"532\" data-h=\"266\"><h4>THE TESORO</h4><p><strong>SPECS:</strong></p><ul><li>Starting at $179,900</li><li>1 bed 1 bath</li><li>400 sq'</li><li>Bedroom closet</li><li>Dual roof pitches</li><li>Standard Appliances: stove, hood vent, refrigerator, washer dryer connections</li><li>Anlan dual pane, all tempered windows</li><li>Shiplap or smooth panel interior</li><li>Combination 26 ga. standing seam metal and wood look exterior siding; fully metal wrapped fascia. Variety of Aesthetics available.</li><li>Build Science: Zip System shear wall and roof decking, 2&quot; closed cell spray foam ceiling cavity, plus added insulation.</li><li>Upgrade options for added cabinetry, entertainment centers, kitchen islands, appliances, all black windows and other aesthetic options.</li><li>CA Title 24 Compliant</li></ul></div></div></div>"
+  },
+  {
+   "id": "78af0b2b-f0d6-4b83-9eb2-88e90dc50abe",
+   "ux": "WidgetBanner",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(0, 0, 0)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Summit Floorplan</h2><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Summit%20Modular%20Floorplan.png\" alt=\"\" data-w=\"1112\" data-h=\"543\">"
+  },
+  {
+   "id": "3b9f21ca-887a-461a-8f3e-c6a37e9e9ff0",
+   "ux": "Widget",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(22, 22, 22)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>CA COMPLIANT MODULAR BUILDS</h2><h4>Factory Built Benefits</h4><p>Factory-built construction offers advantages that traditional site-built construction often struggles to match.</p><p><strong>Less Site Disruption</strong><br>\nShorter installation timelines mean less noise, traffic, debris, and disruption to neighborhoods or properties.</p><p><strong>Scalable for Housing Developments</strong></p><p>Modular construction allows developers to efficiently produce multiple homes with consistent quality and faster deployment.</p><h4>California Compliant</h4><p>A California-compliant modular home can generally be set anywhere a site-built home is allowed, provided the property zoning, access, utilities, and local jurisdiction approvals align with the project.</p><p>Unlike a tiny home on wheels or Park Model RV, a modular home is considered <strong>real property</strong> once installed on a permanent foundation. Because of that, it falls under the same broad regulatory framework as conventional housing.</p><p>Our CA Modular Homes are Title 24 Compliant.</p><h4>Modular Uses</h4><p><strong>ADUs (Accessory Dwelling Units)</strong></p><p>Many modular homes are being used as:</p><ul><li>Backyard ADUs</li><li>Guest houses</li><li>Rental units – Both Short Term and Long Term</li><li>Multigenerational housing</li></ul><p>California’s ADU laws have made factory-built housing significantly more viable in many cities and counties.</p><p>RURAL &amp; AGRICULTURE PROPERTIES</p><p>Modular homes are commonly placed on:</p><ul><li>Ranch land</li><li>Agricultural parcels</li><li>Mountain properties</li><li>Vineyard properties</li></ul><h4>Property Appreciation</h4><p>Unlike many tiny homes on wheels or RV-based structures, modular homes typically appreciate in value alongside the land and surrounding market.</p><p>As property values rise, the home itself can become part of a growing long-term investment.</p><p>This can mean increased resale value. Real property tends to have a broader resale market because buyers are purchasing:</p><ul><li>The home</li><li>The land</li><li>Long-term equity potential</li></ul><p>This often makes modular homes easier to sell than movable structures.</p><h4>Easier Financing</h4><p>Because modular homes are considered real estate, buyers often have access to:</p><ul><li>Conventional mortgages</li><li>FHA and VA loans</li><li>Construction loans</li><li>Refinancing options</li></ul><p>This generally creates lower interest rates and longer repayment terms compared to RV or personal-property financing or chattel loans.</p>"
+  },
+  {
+   "id": "f1f24760-b6ed-449b-bdbc-2136aae78b8e",
+   "ux": "Widget",
+   "dark": true,
+   "alt": false,
+   "bg": "rgb(0, 0, 0)",
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": false,
+   "html": "<h2>Contact us for more information</h2><div class=\"jtc-form\">[jtc_contact_form]</div><h4>JT Collective Tiny Homes</h4>"
+  }
+ ]
+}
