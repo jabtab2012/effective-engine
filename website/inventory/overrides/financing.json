@@ -1,0 +1,18 @@
+{
+ "path": "/financing",
+ "note": "Hand-built: on GoDaddy this content lives inside the header block, which the serializer skips.",
+ "hero": null,
+ "sections": [
+  {
+   "id": "financing",
+   "ux": "Manual",
+   "dark": false,
+   "alt": false,
+   "bg": null,
+   "bgImg": null,
+   "overlay": 0,
+   "fullBleed": true,
+   "html": "<div class=\"row split\" data-cols=\"2\"><div class=\"col\" style=\"--w:6\"><h1>Financing</h1><p class=\"lead\">Yes, we offer financing through 21st Mortgage - offering low monthly payments for our Park Model RV homes that will remain stationary and are legally permitted!</p><p class=\"btn-wrap\"><a class=\"btn\" href=\"https://apply.21stmortgage.com/?sretld=3715-1\">APPLY FOR FINANCING</a></p></div><div class=\"col\" style=\"--w:6\"><img src=\"https://img1.wsimg.com/isteam/ip/f266f488-11cf-49f8-9a13-810fa54186f4/Nelson%206-21-25%2020_-c968035.jpg\" alt=\"\"></div></div>"
+  }
+ ]
+}

@@ -168,8 +168,14 @@ function serializePage() {
   const children = (el, depth) => [...el.childNodes].map(n => walk(n, depth)).join('');
 
   // Content widgets = everything between the header widget and the footer widget.
-  const widgets = [...document.querySelectorAll('[data-ux="Widget"],[data-ux="WidgetBanner"]')]
+  let widgets = [...document.querySelectorAll('[data-ux="Widget"],[data-ux="WidgetBanner"]')]
     .filter(w => !w.parentElement.closest('[data-ux="Widget"],[data-ux="WidgetBanner"]'));
+  // Some pages (e.g. /the-madera, /financing) use plain <section> blocks without Widget wrappers.
+  if (!widgets.length) {
+    widgets = [...document.querySelectorAll('section')]
+      .filter(sec => !sec.parentElement.closest('section'))
+      .filter(sec => !sec.querySelector('nav, [data-ux^="Nav"]') && !/Copyright ©/.test(sec.innerText));
+  }
   const sections = [];
   widgets.forEach(w => {
     if (w.querySelector('[data-ux="Header"],[data-ux="FooterDetails"],[data-ux="NavFooter"]')) return;

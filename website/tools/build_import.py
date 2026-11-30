@@ -140,7 +140,9 @@ def polish(html: str) -> str:
 
 
 def sections_html(path: str) -> str | None:
-    f = SECTIONS / section_name(path)
+    f = INV / "overrides" / section_name(path)  # hand-built pages win
+    if not f.exists():
+        f = SECTIONS / section_name(path)
     if not f.exists():
         return None
     data = json.loads(f.read_text(encoding="utf-8"))

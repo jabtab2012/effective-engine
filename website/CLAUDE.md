@@ -187,7 +187,7 @@ inner-page headers); dead "Built America" button now links to its blog post; con
 - [x] Back up the original photos to Google Drive (281 files)
 - [ ] Upgrade the local copy to current WordPress from wordpress.org
 - [x] Match GoDaddy section layouts (hero, image/text rows, reviews, galleries, FAQ accordions)
-- [ ] /the-madera and /financing still use the plain text layout (serializer found no sections there)
+- [x] /the-madera (plain <section> fallback in the serializer) and /financing (hand-built in `inventory/overrides/financing.json`, since GoDaddy puts its content inside the header block)
 - [ ] Download all original photos before GoDaddy is cancelled
 - [ ] Fill the remaining `TODO`s from the planning chat
 - [ ] Edits to the cost blog post
