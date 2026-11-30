@@ -17,7 +17,7 @@ Anything marked `TODO` is unknown. Never fill it with a guess — ask, or pull i
 | Site inventory (crawl) | **Done 2026-11-30** via Composio/Firecrawl (the session's network blocks the domain directly). 34 URLs → `inventory/urls.csv`. |
 | Page text + images.csv | **Copied** into `inventory/pages/` (34 files) and `inventory/images.csv`, byte-identical to the crawl |
 | WordPress build | **v0.1 running locally**: all 34 URLs, titles and descriptions match the live site (verified). Custom theme `wp-content/themes/jtcollective`; content from `tools/build_import.py` → `import/content.json` → `tools/import.php`. |
-| Photo originals | **Downloaded** (257 files, 139 MB, full resolution) to `/home/user/wp-local/photos` (container only, not in git). The 134 used on pages are in the local Media Library with alt text; no page links to `img1.wsimg.com` any more (verified). Not yet backed up off this container. |
+| Photo originals | **Backed up**: all 281 original files (full resolution) are in Google Drive (jacob@jtcollective.net) → "JT Collective Website Photos (GoDaddy originals)" https://drive.google.com/drive/folders/1DlEGeGcsKJm4n-xqGfXkNOsx2K1WtLY8. The 171 used on pages are in the WordPress Media Library; no page links to `img1.wsimg.com`. Four macOS screenshot names had a narrow no-break space; Drive shows a normal space. |
 | Brief details from the claude.ai planning chat | Partially captured; see section 8 for what's missing |
 
 ---
@@ -184,7 +184,7 @@ inner-page headers); dead "Built America" button now links to its blog post; con
 - [x] Import all pages/posts into WordPress with identical URLs, titles and descriptions
 - [x] Network now allows `img1.wsimg.com`, `wordpress.org`, `jtcollectivetinyhomes.com`
 - [x] Photos downloaded and moved into the Media Library (`tools/localize_images.php`)
-- [ ] Back up the original photos somewhere permanent (Google Drive / Dropbox) before cancelling GoDaddy
+- [x] Back up the original photos to Google Drive (281 files)
 - [ ] Upgrade the local copy to current WordPress from wordpress.org
 - [x] Match GoDaddy section layouts (hero, image/text rows, reviews, galleries, FAQ accordions)
 - [ ] /the-madera and /financing still use the plain text layout (serializer found no sections there)
