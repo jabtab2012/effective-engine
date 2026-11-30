@@ -205,6 +205,14 @@ Tested 2026-11-30 on a blank WordPress: 34/34 URLs/titles/descriptions match, 17
 Latest zips are also in Google Drive (jacob@jtcollective.net) → "JT Collective Website – Install Files".
 Then on the host: `JTC_HUBSPOT_TOKEN` in wp-config.php, WP Mail SMTP, SG Optimizer caching.
 
+### Deployed 2026-11-30
+Theme + import done on https://jacobb295.sg-host.com (via Claude in Chrome). Verified from the cloud session:
+33/34 URLs/titles/descriptions match; 0 GoDaddy image refs; no broken images; importer deleted; noindex on.
+Exception: the Tiny Fest post's slug was sanitized by WordPress to
+`/blog/f/we-took-a-tiny-home-to-tiny-fest-costa-mesa-heres-what-happened`; the original
+`…costa-mesa%E2%80%94here%E2%80%99s-what-happened` 301s there via WordPress's guess — add an explicit
+redirect in Rank Math (Redirections) so it doesn't depend on the guess.
+
 ## 11. Open items
 
 - [ ] Choose hosting
@@ -214,7 +222,9 @@ Then on the host: `JTC_HUBSPOT_TOKEN` in wp-config.php, WP Mail SMTP, SG Optimiz
 - [x] Network now allows `img1.wsimg.com`, `wordpress.org`, `jtcollectivetinyhomes.com`
 - [x] Photos downloaded and moved into the Media Library (`tools/localize_images.php`)
 - [x] Back up the original photos to Google Drive (281 files)
-- [ ] Upgrade the local copy to current WordPress from wordpress.org
+- [x] Site live on SiteGround temporary domain (current WordPress)
+- [ ] Explicit 301 for the Tiny Fest post (see §10)
+- [ ] HubSpot token in wp-config.php, WP Mail SMTP, SiteGround Speed Optimizer
 - [x] Match GoDaddy section layouts (hero, image/text rows, reviews, galleries, FAQ accordions)
 - [x] /the-madera (plain <section> fallback in the serializer) and /financing (hand-built in `inventory/overrides/financing.json`, since GoDaddy puts its content inside the header block)
 - [ ] Download all original photos before GoDaddy is cancelled
